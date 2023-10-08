@@ -136,21 +136,21 @@ Framework:
 
 2. Acceptance Testing:
 - User Case 1: User Registration & Login
-●	As a: new user,
-●	I want to: register and log in to the app,
-●	So that: I can use the personalized features of the app.
+    - As a: new user,
+    - I want to: register and log in to the app,
+    - So that: I can use the personalized features of the app.
 - User Case 2: Recording Emotion Data
-●	As a: registered user,
-●	I want to: record my daily emotion state easily,
-●	So that: the app can analyze my emotion trends over time.
+    - As a: registered user,
+    - I want to: record my daily emotion state easily,
+    - So that: the app can analyze my emotion trends over time.
 - User Case 3: Viewing Investment Recommendations
-●	As a: registered user,
-●	I want to: receive and view personalized investment recommendations,
-●	So that: I can make informed investment decisions based on my emotion state.
+    - As a: registered user,
+    - I want to: receive and view personalized investment recommendations,
+    - So that: I can make informed investment decisions based on my emotion state.
 - User Case 4: Tracking Investment Performance
-●	As a: registered user,
-●	I want to: track the performance of my past investments,
-●	So that: I can understand how well I’ve done and learn from past decisions.
+    - As a: registered user,
+    - I want to: track the performance of my past investments,
+    - So that: I can understand how well I’ve done and learn from past decisions.
 
 
 
