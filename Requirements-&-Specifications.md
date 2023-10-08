@@ -9,14 +9,13 @@ v1.0 - 2023.10.08 Initial version
 
 # Competitive Landscape
 
-    |MyStock 주식매매일지 | 주식 다이어리: 주다 | Emostocks
+  | MyStock 주식매매일지 | 주식 다이어리: 주다 | EmoStocks
 -- | -- | -- | --
 1일 매매일지 작성 | O | O | O
 Calendar을 통해 기록 확인 | X | O | O
 입력한 종목 리스트업 | O | O | O
 주간, 월간 리포트분석 | X | X | O
 메모에 감정기록란 존재 유무 | X | X | O
-
 
 # Functional Requirements
 Functional requirements focus on what our application is supposed to do. The mandatory features in our product are included.
