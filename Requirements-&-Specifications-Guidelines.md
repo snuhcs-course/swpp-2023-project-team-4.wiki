@@ -39,6 +39,17 @@ Functional requirements focus on what our application is supposed to do. The man
 
 # Non-functional Requirements
 
+1. Performance Requirements:
+- Response Time: The application should respond to user inputs and requests within 2 seconds to maintain a seamless user experience.
+- Load Time: The initial loading time of the application should not exceed 5 seconds on standard broadband connections.
+2. Scalability:
+-  The system should be able to support up to 10,000 concurrent users without performance degradation, considering potential growth in the user base.
+3. Availability & Reliability:
+-  The application should have an uptime of 95%, ensuring that services are accessible to users the majority of the time.
+4. Data Integrity 
+-  The system must ensure the accuracy and consistency of data at all times, implementing validation checks and constraints to prevent data corruption.
+
+
 # User Interface Requirements
 
 ![UI - iter1 documentation](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/1fa13966-42d3-44e6-bdb0-85ce39d7fb1f)
