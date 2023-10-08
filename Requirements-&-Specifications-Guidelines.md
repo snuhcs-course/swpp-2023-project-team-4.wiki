@@ -20,7 +20,7 @@ w\:* {behavior:url(#default#vml);}
 {mso-style-name:"바탕글";line-height:160%;margin-left:0pt;margin-right:0pt;text-indent:0pt;margin-top:0pt;margin-bottom:0pt;text-align:justify;word-break:break-hangul;layout-grid-mode:both;vertical-align:baseline;mso-pagination:none;text-autospace:none;mso-padding-alt:0pt 0pt 0pt 0pt;mso-ascii-font-family:함초롬바탕;mso-ascii-font-family:함초롬바탕;mso-font-width:100%;letter-spacing:0pt;mso-text-raise:0pt;font-size:10.0pt;color:#000000;mso-font-kerning:0pt;}
 --></style></head><body><!--StartFragment-->
 
-  | MyStock | 주다 | Emostocks
+  | MyStock 주식매매일지 | 주식 다이어리: 주다 | Emostocks
 -- | -- | -- | --
 1일 매매일지 작성 | O | O | O
 Calendar을 통해 기록 확인 | X | O | O
