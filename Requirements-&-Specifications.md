@@ -22,8 +22,6 @@ Functional requirements focus on what our application is supposed to do. The man
 
 ## Use Cases
 
-## User Stories
-
 Actor | Park Jihun
 :-- | :--
 Goal | Jihun wants to sign up.
@@ -33,6 +31,15 @@ Failure end | Account is not created.
 Trigger | Jihun presses “Sign Up” button.
 Main success scenario | 1. Jihun presses “Sign Up” button. <br> 2. The system shows registration options, and Jihun presses “Get started with Google account” button.  <br> 3. The system shows Google log in page and Jihun signs in with his Google account.  <br> 4. The system shows information input screen.  <br> 5. Jihun fills out all the required fields.  <br> 6. The system activates “Get started” button.  <br> 7. Jihun presses “Get started” button.  <br> 8. Account is successfully created and Jihun is redirected to Main Page.
 Extensions | 1. Fail to sign in with Google account. <br> &nbsp; 1) The system notifies Jihun that the Google account ID or password is incorrect, and then returns him to sign in page.  <br> 2. Already registered with the Google account that Jihun logged in with. <br> &nbsp; 1) The system shows a pop-up to inform Jihun that he is already registered with the Google account and asks him if he wants to log in with the account.  <br> &nbsp; 2) If Jihun selects “Yes,” the system logs him in with the account. <br>  &nbsp; 3) If Jihun selects “No”, the system returns him to the Google account sign in page. <br> 3. Jihun does not fill out all the required fields. <br> &nbsp; 1) The system does not activate the “Get started” button, notifying Jihun that all required fields have not been filled out.
+
+## User Stories
+### Story #1
+Story #1
+As a new user, I want to sign up and create an account, so that I can start using the app.
+Scenario: A new user completes registration.
+User Acceptance Criteria: Given that a user has not registered, when the user presses “Sign Up” button and signs in with his Google account, then the user should see the information input screen. If the user fills all the required fields and press “Get started” button, then the user should see the Main Page(Calendar).
+
+
 
 # Non-functional Requirements
 
