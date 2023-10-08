@@ -1,5 +1,5 @@
 # Revision History
-v1.0 - 2023.10.08 Initial version`
+`v1.0 - 2023.10.08 Initial version`
 
 # System Design
 ## Frontend
