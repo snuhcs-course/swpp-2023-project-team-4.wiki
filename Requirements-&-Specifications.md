@@ -28,7 +28,16 @@ Age | 33
 Sex | Male
 Job | Office worker at a medium sized company
 Goals | - Increase return on stock investment (Priority: high) <br> - Conveniently check his stock balance and transaction history (Priority: low)
-Explanation | Jihun has been working for a mid-sized company in Korea for 7 years. He holds about 30 million won worth of stocks for investment purposes. He reads stock-related news for about 5 minutes every morning and frequently checks stock prices during the day through the stock widget. He trades stocks using a mobile app(MTS) when he is away from home. When he comes home from work, he looks up information using the HTS app on his desktop. He is somewhat adventurous and tends to take some risks for profit.His ability to use IT devices is excellent. He actively solves the problems that arise while using a computer or smartphone, with his knowledge and the Internet.
+Explanation | Jihun has been working for a mid-sized company in Korea for 7 years. He holds about 30 million won worth of stocks for investment purposes. He reads stock-related news for about 5 minutes every morning and frequently checks stock prices during the day through the stock widget. He trades stocks using a mobile app(MTS) when he is away from home. When he comes home from work, he looks up information using the HTS app on his desktop. He is somewhat adventurous and tends to take some risks for profit. <br> His ability to use IT devices is excellent. He actively solves the problems that arise while using a computer or smartphone, with his knowledge and the Internet.
+
+### Secondary Persona
+Name | 정유진(Jeong Yujin)
+:-- | :--
+Age | 22
+Sex | Female
+Job | Undergraduate student
+Goals | - Keeping records of each day’s investments (Priority: high) <br> - Relieve emotions and feelings felt while investing (Priority: medium) <br> - Convenient and emotional app use (Priority: medium)
+Explanation | Yujin is a student attending a four-year university in Seoul. After she started investing in stocks about three months ago, she gradually increased her investment amount and currently holds stocks worth about 5 million won. She pursues stable investments and owns several stocks in small amounts. She checks stock prices and places orders two or three times a day. She only uses mobile apps when investing in stocks.Her ability to use IT devices is at an average level, having no problem installing and learning new apps.
 
 ## Use Cases
 ### Use Case 1
@@ -51,14 +60,20 @@ Precondition | Yujin is signed in and at the main page. She hasn’t recorded he
 Success end | Emotion is recorded and shown in the calendar of the main page.
 Failure end | Emotion is not recorded.
 Trigger | Yujin presses the blank space below today's date on the calendar.
-Main success scenario | Yujin presses the blank space below today's date on the calendar.The system opens an emotion record window.Yujin selects one of five emojis in the window.The system activates the “Confirm” button.Yujin presses the “Confirm” button.The emotion is recorded successfully and the emotion record window disappears. The calendar on the main screen displays the emoji that Yujin selected under today's date.
-Extensions | Yujin does not select any of the five emojis.The system does not activate the “Confirm” button.Yujin presses the cancel button.The system closes the emotion record window.
+Main success scenario | 1. Yujin presses the blank space below today's date on the calendar. <br> 2. The system opens an emotion record window. <br> 3. Yujin selects one of five emojis in the window. <br> 4. The system activates the “Confirm” button. <br> 5. Yujin presses the “Confirm” button. <br> 6. The emotion is recorded successfully and the emotion record window disappears. The calendar on the main screen displays the emoji that Yujin selected under today's date.
+Extensions | 1. Yujin does not select any of the five emojis. <br>     - The system does not activate the “Confirm” button. <br> 2. Yujin presses the cancel button. <br>     - The system closes the emotion record window.
 
 ## User Stories
 ### Story #1
-- As a new user, I want to sign up and create an account, so that I can start using the app.
+**As a new user, I want to sign up and create an account, so that I can start using the app.**
 - Scenario: A new user completes registration.
 - User Acceptance Criteria: Given that a user has not registered, when the user presses “Sign Up” button and signs in with his Google account, then the user should see the information input screen. If the user fills all the required fields and press “Get started” button, then the user should see the Main Page(Calendar).
+
+### Story #2
+**As a stock investor, I want to check my monthly investment report, so that I know how my emotions affect my investments.**
+- Scenario: A user checks a graph showing the relationship between emotions and return on investment in his monthly report.
+- User Acceptance Criteria: Given that a user is signed in and at the main page, when the user presses the “Report tab” button, then the user should see the most recent weekly report. If the user presses the “Monthly” button at the top of the screen, the user should see the most recent monthly report, which includes a graph that shows the relationship between emotions and return on investment.
+
 
 # Non-functional Requirements
 
