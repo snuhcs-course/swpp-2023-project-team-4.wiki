@@ -25,7 +25,7 @@ Functional requirements focus on what our application is supposed to do. The man
 ## User Stories
 
 Actor | Park Jihun
--- | --
+:-- | :--
 Goal | Jihun wants to sign up.
 Precondition | Jihun is at the log in screen, and he doesn’t have an account.
 Success end | Account is created.
