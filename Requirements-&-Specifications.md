@@ -9,7 +9,7 @@ v1.0 - 2023.10.08 Initial version
 
 # Competitive Landscape
 
-| MyStock 주식매매일지 | 주식 다이어리: 주다 | Emostocks
+MyStock 주식매매일지 | 주식 다이어리: 주다 | Emostocks
 -- | -- | -- | --
 1일 매매일지 작성 | O | O | O
 Calendar을 통해 기록 확인 | X | O | O
