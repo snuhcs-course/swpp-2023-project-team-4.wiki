@@ -38,7 +38,7 @@ Functional requirements focus on what our application is supposed to do. The man
 ## User Stories
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-69347140-7fff-3136-56a9-ea87701ef5c3"><div dir="ltr" style="margin-left:0pt;" align="left">
+<!--StartFragment--><b style="font-weight:light;" id="docs-internal-guid-69347140-7fff-3136-56a9-ea87701ef5c3"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Actor | Park Jihun
 -- | --
