@@ -83,7 +83,7 @@ v1.0 - 2023.10.08 Initial version
 ***
 
 # Testing Plan (starting from Iteration 3)
-    - Unit Testing & Integration Testing: Indicate the framework to be used and your coverage goals.
-    - Acceptance Testing: List the 5 user stories for your User Acceptance Test, which should not be modified post iteration 3.
+- Unit Testing & Integration Testing: Indicate the framework to be used and your coverage goals.
+- Acceptance Testing: List the 5 user stories for your User Acceptance Test, which should not be modified post iteration 3.
 
 
