@@ -21,7 +21,7 @@ Calendar을 통해 기록 확인 | X | O | O
 Functional requirements focus on what our application is supposed to do. The mandatory features in our product are included.
 
 ## Use Cases
-
+### Use Case 1
 Actor | Park Jihun
 :-- | :--
 Goal | Jihun wants to sign up.
@@ -34,12 +34,9 @@ Extensions | 1. Fail to sign in with Google account. <br> &nbsp; 1) The system n
 
 ## User Stories
 ### Story #1
-Story #1
-As a new user, I want to sign up and create an account, so that I can start using the app.
-Scenario: A new user completes registration.
-User Acceptance Criteria: Given that a user has not registered, when the user presses “Sign Up” button and signs in with his Google account, then the user should see the information input screen. If the user fills all the required fields and press “Get started” button, then the user should see the Main Page(Calendar).
-
-
+- As a new user, I want to sign up and create an account, so that I can start using the app.
+- Scenario: A new user completes registration.
+- User Acceptance Criteria: Given that a user has not registered, when the user presses “Sign Up” button and signs in with his Google account, then the user should see the information input screen. If the user fills all the required fields and press “Get started” button, then the user should see the Main Page(Calendar).
 
 # Non-functional Requirements
 
