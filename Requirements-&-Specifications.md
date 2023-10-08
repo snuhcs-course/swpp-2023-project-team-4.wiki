@@ -20,6 +20,19 @@ Calendar을 통해 기록 확인 | X | O | O
 # Functional Requirements
 Functional requirements focus on what our application is supposed to do. The mandatory features in our product are included.
 
+## Key Personas and Their Goals
+### Primary Persona
+Name | 박지훈(Park Jihun)
+:--- | :---
+Age | 33
+Sex | Male
+Job | Office worker at a medium sized company
+Goals | Increase return on stock investment (Priority: high)Conveniently check his stock balance and transaction history (Priority: low)
+Explanation | Jihun has been working for a mid-sized company in Korea for 7 years. He holds about 30 million won worth of stocks for investment purposes. He reads stock-related news for about 5 minutes every morning and frequently checks stock prices during the day through the stock widget. He trades stocks using a mobile app(MTS) when he is away from home. When he comes home from work, he looks up information using the HTS app on his desktop. He is somewhat adventurous and tends to take some risks for profit.His ability to use IT devices is excellent. He actively solves the problems that arise while using a computer or smartphone, with his knowledge and the Internet.
+
+</div></b><!--EndFragment-->
+</body>
+</html>
 ## Use Cases
 ### Use Case 1
 Actor | Park Jihun
@@ -31,6 +44,18 @@ Failure end | Account is not created.
 Trigger | Jihun presses “Sign Up” button.
 Main success scenario | 1. Jihun presses “Sign Up” button. <br> 2. The system shows registration options, and Jihun presses “Get started with Google account” button.  <br> 3. The system shows Google log in page and Jihun signs in with his Google account.  <br> 4. The system shows information input screen.  <br> 5. Jihun fills out all the required fields.  <br> 6. The system activates “Get started” button.  <br> 7. Jihun presses “Get started” button.  <br> 8. Account is successfully created and Jihun is redirected to Main Page.
 Extensions | 1. Fail to sign in with Google account. <br> &nbsp; 1) The system notifies Jihun that the Google account ID or password is incorrect, and then returns him to sign in page.  <br> 2. Already registered with the Google account that Jihun logged in with. <br> &nbsp; 1) The system shows a pop-up to inform Jihun that he is already registered with the Google account and asks him if he wants to log in with the account.  <br> &nbsp; 2) If Jihun selects “Yes,” the system logs him in with the account. <br>  &nbsp; 3) If Jihun selects “No”, the system returns him to the Google account sign in page. <br> 3. Jihun does not fill out all the required fields. <br> &nbsp; 1) The system does not activate the “Get started” button, notifying Jihun that all required fields have not been filled out.
+
+### User Case 2
+
+Actor | Jeong Yujin
+:-- | :--
+Goal | Yujin wants to record her current mood/emotions.
+Precondition | Yujin is signed in and at the main page. She hasn’t recorded her emotions today.
+Success end | Emotion is recorded and shown in the calendar of the main page.
+Failure end | Emotion is not recorded.
+Trigger | Yujin presses the blank space below today's date on the calendar.
+Main success scenario | Yujin presses the blank space below today's date on the calendar.The system opens an emotion record window.Yujin selects one of five emojis in the window.The system activates the “Confirm” button.Yujin presses the “Confirm” button.The emotion is recorded successfully and the emotion record window disappears. The calendar on the main screen displays the emoji that Yujin selected under today's date.
+Extensions | Yujin does not select any of the five emojis.The system does not activate the “Confirm” button.Yujin presses the cancel button.The system closes the emotion record window.
 
 ## User Stories
 ### Story #1
