@@ -6,10 +6,10 @@ v1.0 - 2023.10.08 Initial version
 ### System Architecture
 ![flutter_firebase_django.png](https://firebasestorage.googleapis.com/v0/b/swpp-dev.appspot.com/o/flutter_firebase_django.png?alt=media&token=b3c4f42c-8e3e-4314-bfe4-410053176d28&_gl=1*1opc7gl*_ga*MTc4MDIxOTg1My4xNjcxMzUwMDk3*_ga_CW55HF8NVT*MTY5NjY0NzYwNS44LjEuMTY5NjY0NzczOC42MC4wLjA.)
 
-### Class Diagrams and Data Models
+### Implementation Details
 ![flutter_compose.png](https://firebasestorage.googleapis.com/v0/b/swpp-dev.appspot.com/o/frontend_compose.png?alt=media&token=137b7bcd-b3ff-4a98-b625-a77622e9b33b&_gl=1*1sqs7g4*_ga*MTc4MDIxOTg1My4xNjcxMzUwMDk3*_ga_CW55HF8NVT*MTY5NjY0NzYwNS44LjEuMTY5NjY0ODA4Mi42MC4wLjA.)
 
-### Implementation Details
+### App Architecture
 ![flutter_frontend.png](https://firebasestorage.googleapis.com/v0/b/swpp-dev.appspot.com/o/frontend_architecture.png?alt=media&token=445210cc-c542-49bb-b81d-577b69858416&_gl=1*15mujyn*_ga*MTc4MDIxOTg1My4xNjcxMzUwMDk3*_ga_CW55HF8NVT*MTY5NjY0NzYwNS44LjEuMTY5NjY0Nzk5OS42MC4wLjA.)
 
 ### View
@@ -105,13 +105,52 @@ v1.0 - 2023.10.08 Initial version
         - GET /:id: Retrieves user data based on User ID.
         - POST /create: Creates a new user with the given data.
         - PUT /update/:id: Updates user data for the specified User ID.
+    
+- Emotion Data API:
+    - Endpoint: /api/emotion
+    - Methods:
+        - GET /:id: Retrieves emotion data for a specific user.
+        - POST /create: Logs new emotion data entry for a user.
+        - PUT /update/:id: Updates a specific emotion data entry.
 
+- Investment Data API:
+    - Endpoint: /api/investment
+    - Methods:
+        - GET /:id: Retrieves investment data for a specific user.
+        - POST /create: Logs new investment data entry for a user.
+        - PUT /update/:id: Updates a specific investment data entry.
 
+2. External Libraries:
+- Backend: Mongoose: An ODM library for MongoDB and Node.js, which manages relationships between data, provides schema validation, and translates between objects in code and representation in MongoDB.
+- Database: MongoDB: A NoSQL database that uses JSON-like documents with optional schemas. Good for flexibility and scalability.
+- Security Measures:  Implement standard security practices, including but not limited to, using HTTPS, protecting against SQL injection and Cross-site Scripting (XSS), and securing user data.
 
 
 
 # Testing Plan (starting from Iteration 3)
-- Unit Testing & Integration Testing: Indicate the framework to be used and your coverage goals.
-- Acceptance Testing: List the 5 user stories for your User Acceptance Test, which should not be modified post iteration 3.
+1. Unit Testing & Integration Testing:
+Framework:
+- Backend: Mocha & Chai: Mocha provides a test-running environment, while Chai offers various assertion styles.
+- Coverage Goals: Aim for at least 80% code coverage for both frontend and backend components.
+- Procedure: Integration Testing, create tests that cover the interaction between multiple units (e.g., function calls, data flow).
+
+2. Acceptance Testing:
+- User Case 1: User Registration & Login
+●	As a: new user,
+●	I want to: register and log in to the app,
+●	So that: I can use the personalized features of the app.
+- User Case 2: Recording Emotion Data
+●	As a: registered user,
+●	I want to: record my daily emotion state easily,
+●	So that: the app can analyze my emotion trends over time.
+- User Case 3: Viewing Investment Recommendations
+●	As a: registered user,
+●	I want to: receive and view personalized investment recommendations,
+●	So that: I can make informed investment decisions based on my emotion state.
+- User Case 4: Tracking Investment Performance
+●	As a: registered user,
+●	I want to: track the performance of my past investments,
+●	So that: I can understand how well I’ve done and learn from past decisions.
+
 
 
