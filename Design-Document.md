@@ -98,7 +98,7 @@ v1.0 - 2023.10.08 Initial version
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/39a62de4-cfa0-4a1f-b6fb-a98a92ef1830)
 
 ### Implementation Details
-1. APIs (Application Programming Interfaces):
+**1. APIs (Application Programming Interfaces):**
 - User API:
     - Endpoint: /api/user
     - Methods:
@@ -120,7 +120,7 @@ v1.0 - 2023.10.08 Initial version
         - POST /create: Logs new investment data entry for a user.
         - PUT /update/:id: Updates a specific investment data entry.
 
-2. External Libraries:
+**2. External Libraries:**
 - Backend: Mongoose: An ODM library for MongoDB and Node.js, which manages relationships between data, provides schema validation, and translates between objects in code and representation in MongoDB.
 - Database: MongoDB: A NoSQL database that uses JSON-like documents with optional schemas. Good for flexibility and scalability.
 - Security Measures:  Implement standard security practices, including but not limited to, using HTTPS, protecting against SQL injection and Cross-site Scripting (XSS), and securing user data.
@@ -128,13 +128,13 @@ v1.0 - 2023.10.08 Initial version
 
 
 # Testing Plan (starting from Iteration 3)
-1. Unit Testing & Integration Testing:
+**1. Unit Testing & Integration Testing:**
 Framework:
 - Backend: Mocha & Chai: Mocha provides a test-running environment, while Chai offers various assertion styles.
 - Coverage Goals: Aim for at least 80% code coverage for both frontend and backend components.
 - Procedure: Integration Testing, create tests that cover the interaction between multiple units (e.g., function calls, data flow).
 
-2. Acceptance Testing:
+**2. Acceptance Testing:**
 - User Case 1: User Registration & Login
     - As a: new user,
     - I want to: register and log in to the app,
