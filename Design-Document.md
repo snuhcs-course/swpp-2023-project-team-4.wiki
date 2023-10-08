@@ -123,8 +123,6 @@ v1.0 - 2023.10.08 Initial version
 **2. External Libraries:**
 - Backend: Mongoose: An ODM library for MongoDB and Node.js, which manages relationships between data, provides schema validation, and translates between objects in code and representation in MongoDB.
 - Database: MongoDB: A NoSQL database that uses JSON-like documents with optional schemas. Good for flexibility and scalability.
-- Security Measures:  Implement standard security practices, including but not limited to, using HTTPS, protecting against SQL injection and Cross-site Scripting (XSS), and securing user data.
-
 
 
 # Testing Plan (starting from Iteration 3)
