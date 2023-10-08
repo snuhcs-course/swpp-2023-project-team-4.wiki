@@ -15,7 +15,7 @@ o\:* {behavior:url(#default#vml);}
 w\:* {behavior:url(#default#vml);}
 .shape {behavior:url(#default#vml);}
 <![endif]
---></style></head><body><!--StartFragment-->
+--></head><body><!--StartFragment-->
 
   | MyStock 주식매매일지 | 주식 다이어리: 주다 | Emostocks
 -- | -- | -- | --
