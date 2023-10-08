@@ -33,11 +33,11 @@ Functional requirements focus on what our application is supposed to do. The man
 ## Use Cases
 
 ## User Stories
-<html xmlns="http://www.w3.org/TR/REC-html40" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word"><head><!--[if !mso]>
+<html xmlns="http://www.w3.org/TR/REC-html40" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word"><!--[if !mso]>
 
 <![endif]
 
---></head><body><!--StartFragment-->
+--><body><!--StartFragment-->
 
 Actor | Park Jihun
 -- | --
