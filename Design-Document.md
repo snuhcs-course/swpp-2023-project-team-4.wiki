@@ -1,4 +1,4 @@
-# Revision History
+# Document Revision History
 v1.0 - 2023.10.08 Initial version
 
 # System Design
@@ -78,6 +78,8 @@ v1.0 - 2023.10.08 Initial version
 
 - 추상 클래스의 집합인 Repository Interface를 상속해서, 실제 기능을 구현합니다. 이를 통해, Domain Layer에서는 Repository의 실제 내부 구현을 알지 않고도 비즈니스 로직을 사용할 수 있습니다.
 
-
+- Testing Plan (starting from Iteration 3)
+    - Unit Testing & Integration Testing: Indicate the framework to be used and your coverage goals.
+    - Acceptance Testing: List the 5 user stories for your User Acceptance Test, which should not be modified post iteration 3.
 
 
