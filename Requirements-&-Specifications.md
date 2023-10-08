@@ -36,6 +36,23 @@ Functional requirements focus on what our application is supposed to do. The man
 ## Use Cases
 
 ## User Stories
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-69347140-7fff-3136-56a9-ea87701ef5c3"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Actor | Park Jihun
+-- | --
+Goal | Jihun wants to sign up.
+Precondition | Jihun is at the log in screen, and he doesn’t have an account.
+Success end | Account is created.
+Failure end | Account is not created.
+Trigger | Jihun presses “Sign Up” button.
+Main success scenario | Jihun presses “Sign Up” button.The system shows registration options, and Jihun presses “Get started with Google account” button.The system shows Google log in page and Jihun signs in with his Google account.The system shows information input screen.Jihun fills out all the required fields.The system activates “Get started” button.Jihun presses “Get started” button.Account is successfully created and Jihun is redirected to Main Page.
+Extensions | Fail to sign in with Google account.The system notifies Jihun that the Google account ID or password is incorrect, and then returns him to sign in page.Already registered with the Google account that Jihun logged in with.The system shows a pop-up to inform Jihun that he is already registered with the Google account and asks him if he wants to log in with the account.If Jihun selects “Yes,” the system logs him in with the account.If Jihun selects “No”, the system returns him to the Google account sign in page.Jihun does not fill out all the required fields.The system does not activate the “Get started” button, notifying Jihun that all required fields have not been filled out.
+
+</div></b><!--EndFragment-->
+</body>
+</html>
 
 # Non-functional Requirements
 
