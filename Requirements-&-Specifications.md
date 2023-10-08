@@ -27,12 +27,9 @@ Name | 박지훈(Park Jihun)
 Age | 33
 Sex | Male
 Job | Office worker at a medium sized company
-Goals | Increase return on stock investment (Priority: high)Conveniently check his stock balance and transaction history (Priority: low)
+Goals | - Increase return on stock investment (Priority: high) <br> - Conveniently check his stock balance and transaction history (Priority: low)
 Explanation | Jihun has been working for a mid-sized company in Korea for 7 years. He holds about 30 million won worth of stocks for investment purposes. He reads stock-related news for about 5 minutes every morning and frequently checks stock prices during the day through the stock widget. He trades stocks using a mobile app(MTS) when he is away from home. When he comes home from work, he looks up information using the HTS app on his desktop. He is somewhat adventurous and tends to take some risks for profit.His ability to use IT devices is excellent. He actively solves the problems that arise while using a computer or smartphone, with his knowledge and the Internet.
 
-</div></b><!--EndFragment-->
-</body>
-</html>
 ## Use Cases
 ### Use Case 1
 Actor | Park Jihun
