@@ -40,8 +40,8 @@ Functional requirements focus on what our application is supposed to do. The man
 # Non-functional Requirements
 
 - Performance Requirements:
--- Response Time: The application should respond to user inputs and requests within 2 seconds to maintain a seamless user experience.
--- Load Time: The initial loading time of the application should not exceed 5 seconds on standard broadband connections.
+ - Response Time: The application should respond to user inputs and requests within 2 seconds to maintain a seamless user experience.
+ - Load Time: The initial loading time of the application should not exceed 5 seconds on standard broadband connections.
 - Scalability:
 -- The system should be able to support up to 10,000 concurrent users without performance degradation, considering potential growth in the user base.
 - Availability & Reliability:
