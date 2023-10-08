@@ -1,8 +1,6 @@
 # Document Revision History
 v1.0 - 2023.10.08 Initial version
 
-***
-
 # System Design
 ## Frontend
 ![flutter_firebase_django.png](https://firebasestorage.googleapis.com/v0/b/swpp-dev.appspot.com/o/flutter_firebase_django.png?alt=media&token=b3c4f42c-8e3e-4314-bfe4-410053176d28&_gl=1*1opc7gl*_ga*MTc4MDIxOTg1My4xNjcxMzUwMDk3*_ga_CW55HF8NVT*MTY5NjY0NzYwNS44LjEuMTY5NjY0NzczOC42MC4wLjA.)
@@ -79,8 +77,6 @@ v1.0 - 2023.10.08 Initial version
 ### Repository Implements
 
 - 추상 클래스의 집합인 Repository Interface를 상속해서, 실제 기능을 구현합니다. 이를 통해, Domain Layer에서는 Repository의 실제 내부 구현을 알지 않고도 비즈니스 로직을 사용할 수 있습니다.
-
-***
 
 # Testing Plan (starting from Iteration 3)
 - Unit Testing & Integration Testing: Indicate the framework to be used and your coverage goals.
