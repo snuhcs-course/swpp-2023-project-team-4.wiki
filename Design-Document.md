@@ -13,7 +13,10 @@ v1.0 - 2023.10.08 Initial version
 ![flutter_frontend.png](https://firebasestorage.googleapis.com/v0/b/swpp-dev.appspot.com/o/frontend_architecture.png?alt=media&token=445210cc-c542-49bb-b81d-577b69858416&_gl=1*15mujyn*_ga*MTc4MDIxOTg1My4xNjcxMzUwMDk3*_ga_CW55HF8NVT*MTY5NjY0NzYwNS44LjEuMTY5NjY0Nzk5OS42MC4wLjA.)
 
 ### View
-
+- The code is comprised of implementations of the screens that users see.
+- It displays data received from the server to the users and accepts user inputs.
+- If any user input is related to business logic, the methods performing those actions are all taken from within the ViewModel.
+- If a user's input is not particularly related to business logic, the methods performing those actions are declared and used within the View.
 
 
 ### ViewModel
@@ -33,7 +36,7 @@ v1.0 - 2023.10.08 Initial version
     - Additionally, using Stream allows for the separation of data call logic and screen rendering logic. The implementation method is as follows:
         1. The View receives user input, and the ViewModel makes a data call through the UseCase.
         2. Once the UseCase receives data from the server, it places this data into a Stream.
-            - 예시
+            - Example
                 
                 ```dart
                 class FetchMembersUseCase {
