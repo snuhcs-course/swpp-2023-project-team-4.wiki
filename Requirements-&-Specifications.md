@@ -14,7 +14,6 @@ v\:* {behavior:url(#default#vml);}
 o\:* {behavior:url(#default#vml);}
 w\:* {behavior:url(#default#vml);}
 .shape {behavior:url(#default#vml);}
-</style>
 <![endif]
 --></style></head><body><!--StartFragment-->
 
