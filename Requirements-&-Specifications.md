@@ -8,14 +8,7 @@ v1.0 - 2023.10.08 Initial version
 &nbsp; EmoStocks is targeting customers in the age range of 20 to 40 who are enthusiastic about stock trading, including students and working professionals. Specifically, our app is designed to cater to users who frequently engage in trading but experience significant fluctuations in their profitability, those who enjoy trading but do not maintain records or provide feedback on their past trades, and users who tend to trade emotionally and impulsively. These user segments are our primary focus for EmoStocks.
 
 # Competitive Landscape
-<html xmlns="http://www.w3.org/TR/REC-html40" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word"><head><!--[if !mso]>
-<style>
-v\:* {behavior:url(#default#vml);}
-o\:* {behavior:url(#default#vml);}
-w\:* {behavior:url(#default#vml);}
-.shape {behavior:url(#default#vml);}
-<![endif]
---></head><body><!--StartFragment-->
+
 
   | MyStock 주식매매일지 | 주식 다이어리: 주다 | Emostocks
 -- | -- | -- | --
