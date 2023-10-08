@@ -3,11 +3,13 @@ v1.0 - 2023.10.08 Initial version
 
 # System Design
 ## Frontend
+### System Architecture
 ![flutter_firebase_django.png](https://firebasestorage.googleapis.com/v0/b/swpp-dev.appspot.com/o/flutter_firebase_django.png?alt=media&token=b3c4f42c-8e3e-4314-bfe4-410053176d28&_gl=1*1opc7gl*_ga*MTc4MDIxOTg1My4xNjcxMzUwMDk3*_ga_CW55HF8NVT*MTY5NjY0NzYwNS44LjEuMTY5NjY0NzczOC42MC4wLjA.)
 
-
+### Class Diagrams and Data Models
 ![flutter_compose.png](https://firebasestorage.googleapis.com/v0/b/swpp-dev.appspot.com/o/frontend_compose.png?alt=media&token=137b7bcd-b3ff-4a98-b625-a77622e9b33b&_gl=1*1sqs7g4*_ga*MTc4MDIxOTg1My4xNjcxMzUwMDk3*_ga_CW55HF8NVT*MTY5NjY0NzYwNS44LjEuMTY5NjY0ODA4Mi42MC4wLjA.)
 
+### Implementation Details
 ![flutter_frontend.png](https://firebasestorage.googleapis.com/v0/b/swpp-dev.appspot.com/o/frontend_architecture.png?alt=media&token=445210cc-c542-49bb-b81d-577b69858416&_gl=1*15mujyn*_ga*MTc4MDIxOTg1My4xNjcxMzUwMDk3*_ga_CW55HF8NVT*MTY5NjY0NzYwNS44LjEuMTY5NjY0Nzk5OS42MC4wLjA.)
 
 ### View
@@ -77,6 +79,36 @@ v1.0 - 2023.10.08 Initial version
 ### Repository Implements
 
 - 추상 클래스의 집합인 Repository Interface를 상속해서, 실제 기능을 구현합니다. 이를 통해, Domain Layer에서는 Repository의 실제 내부 구현을 알지 않고도 비즈니스 로직을 사용할 수 있습니다.
+
+## Backend
+### System Architecture
+![image](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/19439c71-9f33-4e11-b89d-0b7507517fcf)
+- Controller (Server-Side Logic):
+    - Processes requests from the client, executes business logic, interacts with the model, and sends back the response.
+    - Implement using backend frameworks ‘Django’.
+- Model (Data Handling):
+    - Responsible for data retrieval, storage, and processing.
+    - Interacts with databases, external APIs, or other data sources.
+    - Implement using ORM tools, database drivers, or data handling libraries.
+- Database
+    - Stores users’ emotional state records, investment decisions, and other relevant data.
+    - Consider using SQL databases ‘MySQ’L for structured data, or NoSQL databases MongoDB for flexible data schema.
+
+### Class Diagrams and Data Models
+![image](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/39a62de4-cfa0-4a1f-b6fb-a98a92ef1830)
+
+### Implementation Details
+1. APIs (Application Programming Interfaces):
+- User API:
+    - Endpoint: /api/user
+    - Methods:
+        - GET /:id: Retrieves user data based on User ID.
+        - POST /create: Creates a new user with the given data.
+        - PUT /update/:id: Updates user data for the specified User ID.
+
+
+
+
 
 # Testing Plan (starting from Iteration 3)
 - Unit Testing & Integration Testing: Indicate the framework to be used and your coverage goals.
