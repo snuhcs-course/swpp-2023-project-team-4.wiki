@@ -44,14 +44,14 @@ Explanation | &nbsp; Yujin is a student attending a four-year university in Seou
 Actor | Park Jihun
 :-- | :--
 Goal | Jihun wants to sign up.
-Precondition | Jihun is at the log in screen, and he doesn’t have an account.
+Precondition | Jihun is at the login screen.
 Success end | Account is created.
 Failure end | Account is not created.
-Trigger | Jihun presses “Sign Up” button.
-Main success scenario | 1. Jihun presses “Sign Up” button. <br> 2. The system shows registration options, and Jihun presses “Get started with Google account” button.  <br> 3. The system shows Google log in page and Jihun signs in with his Google account.  <br> 4. The system shows information input screen.  <br> 5. Jihun fills out all the required fields.  <br> 6. The system activates “Get started” button.  <br> 7. Jihun presses “Get started” button.  <br> 8. Account is successfully created and Jihun is redirected to Main Page.
-Extensions | 1. Fail to sign in with Google account. <br> &nbsp; 1) The system notifies Jihun that the Google account ID or password is incorrect, and then returns him to sign in page.  <br> 2. Already registered with the Google account that Jihun logged in with. <br> &nbsp; 1) The system shows a pop-up to inform Jihun that he is already registered with the Google account and asks him if he wants to log in with the account.  <br> &nbsp; 2) If Jihun selects “Yes,” the system logs him in with the account. <br>  &nbsp; 3) If Jihun selects “No”, the system returns him to the Google account sign in page. <br> 3. Jihun does not fill out all the required fields. <br> &nbsp; 1) The system does not activate the “Get started” button, notifying Jihun that all required fields have not been filled out.
+Trigger | Jihun presses the “Sign Up” button.
+Main success scenario | 1. Jihun presses the “Sign Up” button. <br> 2. The system shows registration options, and Jihun presses the “Get started with Google account” button.  <br> 3. The system shows Google login page and Jihun signs in with his Google account.  <br> 4. The system shows an information input screen.  <br> 5. Jihun fills out all the required fields.  <br> 6. The system activates the “Get started” button.  <br> 7. Jihun presses the “Get started” button.  <br> 8. Account is successfully created and Jihun is redirected to the main page.
+Extensions | 1. Fail to sign in with Google account. <br> &nbsp; 1) The system notifies Jihun that the Google account ID or password is incorrect, and then returns him to the Google login page.  <br> 2. Already registered with the Google account that Jihun signed in with. <br> &nbsp; 1) The system shows a pop-up to inform Jihun that he is already registered with the Google account and asks him if he wants to log in with the account.  <br> &nbsp; 2) If Jihun selects “Yes”, the system logs him in with the account. <br>  &nbsp; 3) If Jihun selects “No”, the system returns him to the Google login page. <br> 3. Jihun does not fill out all the required fields. <br> &nbsp; 1) The system does not activate the “Get started” button, notifying Jihun that all required fields have not been filled out.
 
-### User Case 2
+### Use Case 2
 
 Actor | Jeong Yujin
 :-- | :--
@@ -61,13 +61,13 @@ Success end | Emotion is recorded and shown in the calendar of the main page.
 Failure end | Emotion is not recorded.
 Trigger | Yujin presses the blank space below today's date on the calendar.
 Main success scenario | 1. Yujin presses the blank space below today's date on the calendar. <br> 2. The system opens an emotion record window. <br> 3. Yujin selects one of five emojis in the window. <br> 4. The system activates the “Confirm” button. <br> 5. Yujin presses the “Confirm” button. <br> 6. The emotion is recorded successfully and the emotion record window disappears. The calendar on the main screen displays the emoji that Yujin selected under today's date.
-Extensions | 1. Yujin does not select any of the five emojis. <br>     - The system does not activate the “Confirm” button. <br> 2. Yujin presses the cancel button. <br>     - The system closes the emotion record window.
+Extensions | 1. Yujin does not select any of the five emojis. <br> &nbsp; 1) The system does not activate the “Confirm” button. <br> 2. Yujin presses the cancel button. <br> &nbsp; 1) The system closes the emotion record window.
 
 ## User Stories
 ### Story #1
 **As a new user, I want to sign up and create an account, so that I can start using the app.**
 - Scenario: A new user completes registration.
-- User Acceptance Criteria: Given that a user has not registered, when the user presses “Sign Up” button and signs in with his Google account, then the user should see the information input screen. If the user fills all the required fields and press “Get started” button, then the user should see the Main Page(Calendar).
+- User Acceptance Criteria: Given that a user has not registered, when the user presses the “Sign Up” button and signs in with his Google account, then the user should see the information input screen. If the user fills all the required fields and presses the “Get started” button, then the user should see the main page which includes a calendar.
 
 ### Story #2
 **As a stock investor, I want to check my monthly investment report, so that I know how my emotions affect my investments.**
