@@ -126,31 +126,5 @@ v1.0 - 2023.10.08 Initial version
 - Database: MongoDB: A NoSQL database that uses JSON-like documents with optional schemas. Good for flexibility and scalability.
 
 
-# Testing Plan (starting from Iteration 3)
-**1. Unit Testing & Integration Testing:**
-
-Framework:
-- Backend: Mocha & Chai: Mocha provides a test-running environment, while Chai offers various assertion styles.
-- Coverage Goals: Aim for at least 80% code coverage for both frontend and backend components.
-- Procedure: Integration Testing, create tests that cover the interaction between multiple units (e.g., function calls, data flow).
-
-**2. Acceptance Testing:**
-- User Case 1: User Registration & Login
-    - As a: new user,
-    - I want to: register and log in to the app,
-    - So that: I can use the personalized features of the app.
-- User Case 2: Recording Emotion Data
-    - As a: registered user,
-    - I want to: record my daily emotion state easily,
-    - So that: the app can analyze my emotion trends over time.
-- User Case 3: Viewing Investment Recommendations
-    - As a: registered user,
-    - I want to: receive and view personalized investment recommendations,
-    - So that: I can make informed investment decisions based on my emotion state.
-- User Case 4: Tracking Investment Performance
-    - As a: registered user,
-    - I want to: track the performance of my past investments,
-    - So that: I can understand how well I’ve done and learn from past decisions.
-
 
 
