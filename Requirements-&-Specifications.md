@@ -39,6 +39,32 @@ Job | Undergraduate student
 Goals | - Keeping records of each day’s investments (Priority: high) <br> - Relieve emotions and feelings felt while investing (Priority: medium) <br> - Convenient and emotional app use (Priority: medium)
 Explanation | &nbsp; Yujin is a student attending a four-year university in Seoul. After she started investing in stocks about three months ago, she gradually increased her investment amount and currently holds stocks worth about 5 million won. She pursues stable investments and owns several stocks in small amounts. She checks stock prices and places orders two or three times a day. She only uses mobile apps when investing in stocks. <br> &nbsp; Her ability to use IT devices is at an average level, having no problem installing and learning new apps.
 
+# Testing Plan (starting from Iteration 3)
+**1. Unit Testing & Integration Testing:**
+
+Framework:
+- Backend: Mocha & Chai: Mocha provides a test-running environment, while Chai offers various assertion styles.
+- Coverage Goals: Aim for at least 80% code coverage for both frontend and backend components.
+- Procedure: Integration Testing, create tests that cover the interaction between multiple units (e.g., function calls, data flow).
+
+**2. Acceptance Testing:**
+- User Case 1: User Registration & Login
+    - As a: new user,
+    - I want to: register and log in to the app,
+    - So that: I can use the personalized features of the app.
+- User Case 2: Recording Emotion Data
+    - As a: registered user,
+    - I want to: record my daily emotion state easily,
+    - So that: the app can analyze my emotion trends over time.
+- User Case 3: Viewing Investment Recommendations
+    - As a: registered user,
+    - I want to: receive and view personalized investment recommendations,
+    - So that: I can make informed investment decisions based on my emotion state.
+- User Case 4: Tracking Investment Performance
+    - As a: registered user,
+    - I want to: track the performance of my past investments,
+    - So that: I can understand how well I’ve done and learn from past decisions.
+
 ## Use Cases
 ### Use Case 1
 Actor | Park Jihun
