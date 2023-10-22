@@ -14,7 +14,7 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
 ### App Architecture
 ![flutter_frontend.png](https://firebasestorage.googleapis.com/v0/b/swpp-dev.appspot.com/o/frontend_architecture.png?alt=media&token=445210cc-c542-49bb-b81d-577b69858416&_gl=1*15mujyn*_ga*MTc4MDIxOTg1My4xNjcxMzUwMDk3*_ga_CW55HF8NVT*MTY5NjY0NzYwNS44LjEuMTY5NjY0Nzk5OS42MC4wLjA.)
 
-### Class Diagram
+### _Class Diagram_
 ![flutter_class_diagram.png](https://firebasestorage.googleapis.com/v0/b/swpp-dev.appspot.com/o/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202023-10-22%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%203.05.42.png?alt=media&token=a62cf366-a8cb-4fd0-aed3-02f66d072478&_gl=1*1t2vtfl*_ga*MTc4MDIxOTg1My4xNjcxMzUwMDk3*_ga_CW55HF8NVT*MTY5Nzk1NDgyMC4xMC4xLjE2OTc5NTUwMTguMzcuMC4w)
 
 ### View
@@ -104,9 +104,9 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/39a62de4-cfa0-4a1f-b6fb-a98a92ef1830)
 
 ### Implementation Details
-#### APIs (Application Programming Interfaces) ####
-**1. User Authentication**
-- Register
+#### _APIs (Application Programming Interfaces)_ ####
+**_1. User Authentication_**
+- _Register_
     - Endpoint: `api/user/signup/`
     - Request
         - POST
@@ -133,7 +133,7 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
             }
             ```
 
-- Sign in
+- _Sign in_
     - Endpoint: `api/user/signin/`
     - Request
         - POST
@@ -157,7 +157,7 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
             }
             ```
 
-- Sign out
+- _Sign out_
     - Endpoint: `api/user/signout/`
     - Request
         - POST
@@ -180,8 +180,8 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
             }
             ```
 
-**2. Emotion**
-- Get emotion data (for calendar)
+**_2. Emotion_**
+- _Get emotion data (for calendar)_
     - Endpoint: `api/user/<string: google_id>/emotions/`
     - Description: 유저의 최근 6개월간 감정 기록을 불러옵니다.
     - Request
@@ -208,7 +208,7 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
             }
             ```
 
-- Record
+- _Record_
     - Endpoint: `api/user/<string: google_id>/emotions/<int: year>/<int: month>/<int: date>/`
     - Description: 유저가 메인 화면의 달력을 통해 감정을 등록/수정/삭제합니다.
     - Request
@@ -255,8 +255,8 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
             }
             ```
 
-**3. Stock**
-- Get stock information by name
+**_3. Stock_**
+- _Get stock information by name_
     - Endpoint: `api/stocks/`
     - Description: 요청한 문자열이 종목 이름에 포함되어 있는 주식 종목들의 정보를 불러옵니다.
     - Request
@@ -278,7 +278,7 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
             ```
         - Status: 404 Not Found
 
-- Get stock information by ticker
+- _Get stock information by ticker_
     - Endpoint: `api/stocks/<int: ticker>/`
     - Description: 특정 주식 종목의 세부 정보를 불러옵니다.
     - Request
@@ -313,7 +313,7 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
             }
             ```
 
-- User balance
+- _User balance_
     - Endpoint: `api/user/<string: google_id>/stocks/`
     - Description: 유저의 주식 잔고를 불러옵니다.
     - Request
@@ -341,7 +341,7 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
             }
             ```
 
-- User balance update
+- _User balance update_
     - Endpoint: `api/user/<string: google_id>/stocks/<int: ticker>/`
     - Description: 유저가 특정 주식 종목을 자신의 잔고에 추가하거나, 매수/매도 거래를 잔고에 반영합니다.
     - Request
@@ -373,8 +373,8 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
             }
             ```
 
-**4. Report**
-- Get weekly report
+**_4. Report_**
+- _Get weekly report_
     - Endpoint: `api/user/<string: google_id>/reports/<int: year>/<int: month>/<int: week>/`
     - Description: 유저의 주간 리포트를 불러옵니다.
     - Request
@@ -400,8 +400,8 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
             }
             ```
 
-- Get monthly report
-    - Endpoint: `api/user/<string: google_id>/reports/<int: year>/<int: month>/`
+- _Get monthly report_
+    - _Endpoint: `api/user/<string: google_id>/reports/<int: year>/<int: month>/`_
     - Description: 유저의 월간 리포트를 불러옵니다.
     - Request
         - GET
@@ -426,8 +426,8 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
             }
             ```
 
-#### External Libraries ####
-- Database: PostgreSQL
+#### _External Libraries_ ####
+- _Database: PostgreSQL_
 
 
 # Testing Plan (starting from Iteration 3)
