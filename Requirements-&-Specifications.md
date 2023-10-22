@@ -9,7 +9,7 @@ v1.1 - 2023.10.22 Updated Competitive Landscape, User Interface, User Stories
 # Customer
 &nbsp; EmoStocks is targeting customers in the age range of 20 to 40 who are enthusiastic about stock trading, including students and working professionals. Specifically, our app is designed to cater to users who frequently engage in trading but experience significant fluctuations in their profitability, those who enjoy trading but do not maintain records or provide feedback on their past trades, and users who tend to trade emotionally and impulsively. These user segments are our primary focus for EmoStocks.
 
-# Competitive Landscape
+# _Competitive Landscape_
 
   | 도미노 | 주식일지 | EmoStocks
 -- | -- | -- | --
@@ -77,22 +77,22 @@ Extensions | 1. Yujin does not select any of the five emojis. <br> &nbsp; 1) The
 - User Acceptance Criteria: Given that a user is signed in and at the main page, when the user presses the “Report tab” button, then the user should see the most recent weekly report. If the user presses the “Monthly” button at the top of the screen, the user should see the most recent monthly report, which includes a graph that shows the relationship between emotions and return on investment.
 
 //Saving For later updates - later to be changed
-- Story 3: User Registration & Login
-    - As a: new user,
-    - I want to: register and log in to the app,
-    - So that: I can use the personalized features of the app.
-- Story 4: Recording Emotion Data
-    - As a: registered user,
-    - I want to: record my daily emotion state easily,
-    - So that: the app can analyze my emotion trends over time.
-- Story 5: Viewing Investment Recommendations
-    - As a: registered user,
-    - I want to: receive and view personalized investment recommendations,
-    - So that: I can make informed investment decisions based on my emotion state.
-- Story 6: Tracking Investment Performance
-    - As a: registered user,
-    - I want to: track the performance of my past investments,
-    - So that: I can understand how well I’ve done and learn from past decisions.
+- _Story 3: User Registration & Login_
+    - _As a: new user,_
+    - _I want to: register and log in to the app,_
+    - _So that: I can use the personalized features of the app._
+- _Story 4: Recording Emotion Data_
+    - _As a: registered user,_
+    - _I want to: record my daily emotion state easily,_
+    - _So that: the app can analyze my emotion trends over time._
+- _Story 5: Viewing Investment Recommendations_
+    - _As a: registered user,_
+    - _I want to: receive and view personalized investment recommendations,_
+    - _So that: I can make informed investment decisions based on my emotion state._
+- _Story 6: Tracking Investment Performance_
+    - _As a: registered user,_
+    - _I want to: track the performance of my past investments,_
+    - _So that: I can understand how well I’ve done and learn from past decisions._
 
 
 # Non-functional Requirements
@@ -108,7 +108,7 @@ Extensions | 1. Yujin does not select any of the five emojis. <br> &nbsp; 1) The
     - The system must ensure the accuracy and consistency of data at all times, implementing validation checks and constraints to prevent data corruption.
 
 
-# User Interface Requirements
+# _User Interface Requirements_
 
 ![UI - iter1 documentation](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/1fa13966-42d3-44e6-bdb0-85ce39d7fb1f)
 ![UI - iter2 documentation](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/febcd324-3bd9-4e10-ad46-29af429116a3)
