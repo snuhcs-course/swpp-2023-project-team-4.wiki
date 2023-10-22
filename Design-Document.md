@@ -131,5 +131,12 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram
 - Database: MongoDB: A NoSQL database that uses JSON-like documents with optional schemas. Good for flexibility and scalability.
 
 
+# Testing Plan (starting from Iteration 3)
+**1. Unit Testing & Integration Testing:**
 
+Framework:
+- Backend: Mocha & Chai: Mocha provides a test-running environment, while Chai offers various assertion styles.
+- Coverage Goals: Aim for at least 80% code coverage for both frontend and backend components.
+- Procedure: Integration Testing, create tests that cover the interaction between multiple units (e.g., function calls, data flow).
 
+**2. Acceptance Testing:**
