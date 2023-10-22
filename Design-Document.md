@@ -1,5 +1,6 @@
 # Document Revision History
 v1.0 - 2023.10.08 Initial version
+v1.1 - 2023.10.22 Upload Frontend Class Diagram
 
 # System Design
 ## Frontend
@@ -11,6 +12,9 @@ v1.0 - 2023.10.08 Initial version
 
 ### App Architecture
 ![flutter_frontend.png](https://firebasestorage.googleapis.com/v0/b/swpp-dev.appspot.com/o/frontend_architecture.png?alt=media&token=445210cc-c542-49bb-b81d-577b69858416&_gl=1*15mujyn*_ga*MTc4MDIxOTg1My4xNjcxMzUwMDk3*_ga_CW55HF8NVT*MTY5NjY0NzYwNS44LjEuMTY5NjY0Nzk5OS42MC4wLjA.)
+
+### Class Diagram
+![flutter_class_diagram.png](https://firebasestorage.googleapis.com/v0/b/swpp-dev.appspot.com/o/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202023-10-22%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%203.05.42.png?alt=media&token=a62cf366-a8cb-4fd0-aed3-02f66d072478&_gl=1*1t2vtfl*_ga*MTc4MDIxOTg1My4xNjcxMzUwMDk3*_ga_CW55HF8NVT*MTY5Nzk1NDgyMC4xMC4xLjE2OTc5NTUwMTguMzcuMC4w)
 
 ### View
 - The code is comprised of implementations of the screens that users see.
