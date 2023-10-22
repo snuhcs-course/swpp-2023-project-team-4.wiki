@@ -1,7 +1,7 @@
 # Document Revision History
 v1.0 - 2023.10.08 Initial version
 
-v1.1 - 2023.10.22 Upload Frontend Class Diagram
+v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & External Libraries
 
 # System Design
 ## Frontend
@@ -104,31 +104,330 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram
 ![image](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/39a62de4-cfa0-4a1f-b6fb-a98a92ef1830)
 
 ### Implementation Details
-**1. APIs (Application Programming Interfaces):**
-- User API:
-    - Endpoint: /api/user
-    - Methods:
-        - GET /:id: Retrieves user data based on User ID.
-        - POST /create: Creates a new user with the given data.
-        - PUT /update/:id: Updates user data for the specified User ID.
-    
-- Emotion Data API:
-    - Endpoint: /api/emotion
-    - Methods:
-        - GET /:id: Retrieves emotion data for a specific user.
-        - POST /create: Logs new emotion data entry for a user.
-        - PUT /update/:id: Updates a specific emotion data entry.
+#### APIs (Application Programming Interfaces) ####
+**1. User Authentication**
+- Register
+    - Endpoint: `api/user/signup/`
+    - Request
+        - POST
+            ```json
+            {
+                "google_id": "string",
+                "nickname": "string"
+            }
+            ```
+    - Response
+        - Status: 201 Created
+            ```json
+            {
+                "access token": "string",
+                "refresh token": "string"
+            }
+            ```
+        - Status: 400 Bad Request
+            ```json
+            {
+                "<error type>": [
+                    "<error message>"
+                ]
+            }
+            ```
 
-- Investment Data API:
-    - Endpoint: /api/investment
-    - Methods:
-        - GET /:id: Retrieves investment data for a specific user.
-        - POST /create: Logs new investment data entry for a user.
-        - PUT /update/:id: Updates a specific investment data entry.
+- Sign in
+    - Endpoint: `api/user/signin/`
+    - Request
+        - POST
+            ```json
+            {
+                "google_id": "string"
+            }
+            ```
+    - Response
+        - Status: 200 OK
+            ```json
+            {
+                "access token": "string",
+                "refresh token": "string"
+            }
+            ```
+        - Status: 401 Unauthorized
+            ```json
+            {
+                "message": "User with Google id ‘<google_id>’ doesn’t exist."
+            }
+            ```
 
-**2. External Libraries:**
-- Backend: Mongoose: An ODM library for MongoDB and Node.js, which manages relationships between data, provides schema validation, and translates between objects in code and representation in MongoDB.
-- Database: MongoDB: A NoSQL database that uses JSON-like documents with optional schemas. Good for flexibility and scalability.
+- Sign out
+    - Endpoint: `api/user/signout/`
+    - Request
+        - POST
+            ```json
+            {}
+            ```
+    - Response
+        - Status: 200 OK
+            ```json
+            {
+                "message": "Signout Success"
+            }
+            ```
+        - Status: 401 Unauthorized
+            ```json
+            {
+                "<error type>": [
+                    "<error message>"
+                ]
+            }
+            ```
+
+**2. Emotion**
+- Get emotion data (for calendar)
+    - Endpoint: `api/user/<string: google_id>/emotions/`
+    - Description: 유저의 최근 6개월간 감정 기록을 불러옵니다.
+    - Request
+        - GET
+            ```json
+            {}
+            ```
+    - Response
+        - Status: 200 OK
+            ```json
+            {
+                "emotions_all": [
+                    {
+                        "year": "int",
+                        "month": "int",
+                        "emotions": [
+                            {
+                                "date": "int",
+                                "emotion": "int"
+                            }, ...
+                        ]
+                    }, ...
+                ]
+            }
+            ```
+
+- Record
+    - Endpoint: `api/user/<string: google_id>/emotions/<int: year>/<int: month>/<int: date>/`
+    - Description: 유저가 메인 화면의 달력을 통해 감정을 등록/수정/삭제합니다.
+    - Request
+        - PUT
+            ```json
+            {
+                "emotion": "int"
+            }
+            ```
+        - DELETE
+            ```json
+            {}
+            ```
+    - Response (PUT)
+        - Status: 201 Created / 200 OK
+            ```json
+            {
+                "message": "Record Success"
+            }
+            ```
+        - Status: 405 Method Not Allowed
+            ```json
+            {
+                "message": "Not allowed to modify emotions from before this week"
+            }
+            ```
+    - Response (DELETE)
+        - Status: 200 OK
+            ```json
+            {
+                "message": "Delete Success"
+            }
+            ```
+        - Status: 404 Not Found
+            ```json
+            {
+                "message": "No emotion record for that date"
+            }
+            ```
+        - Status: 405 Method Not Allowed
+            ```json
+            {
+                "message": "Not allowed to modify emotions from before this week"
+            }
+            ```
+
+**3. Stock**
+- Get stock information by name
+    - Endpoint: `api/stocks/`
+    - Description: 요청한 문자열이 종목 이름에 포함되어 있는 주식 종목들의 정보를 불러옵니다.
+    - Request
+        - GET <br> `Query: name=<string>`
+    - Response
+        - Status: 200 OK
+            ```json
+            {
+                "stocks": [
+                    {
+                        "ticker": "int",
+                        "name": "string",
+                        "market": "int",
+                        "current_price": "int",
+                        "fluctuation_rate": "float"
+                    }, ...
+                ]
+            }
+            ```
+        - Status: 404 Not Found
+
+- Get stock information by ticker
+    - Endpoint: `api/stocks/<int: ticker>/`
+    - Description: 특정 주식 종목의 세부 정보를 불러옵니다.
+    - Request
+        - GET
+            ```json
+            {}
+            ```
+    - Response
+        - Status: 200 OK
+            ```json
+            {
+                "name": "string",
+                "market": "int",
+                "current_price": "int",
+                "previous_close": "int",
+                "fluctuation_rate": "float",
+                "market_cap": "int",
+                "open": "int",
+                "low": "int",
+                "high": "int",
+                "low_52": "int",
+                "high_52": "int",
+                "volume": "int",
+                "per": "float",
+                "pbr": "float",
+            }
+            ```
+        - Status: 404 Not Found
+            ```json
+            {
+                "message": "Stock with ticker ‘<ticker>’ doesn’t exist."
+            }
+            ```
+
+- User balance
+    - Endpoint: `api/user/<string: google_id>/stocks/`
+    - Description: 유저의 주식 잔고를 불러옵니다.
+    - Request
+        - GET
+            ```json
+            {}
+            ```
+    - Response
+        - Status: 200 OK
+            ```json
+            {
+                "stocks": [
+                    {
+                        "ticker": "int",
+                        "average_price": "int",
+                        "quantity": "int"
+                    }, ...
+                ]
+            }
+            ```
+        - Status: 404 Not Found
+            ```json
+            {
+                "message": "User with Google id ‘<google_id>’ doesn’t exist."
+            }
+            ```
+
+- User balance update
+    - Endpoint: `api/user/<string: google_id>/stocks/<int: ticker>/`
+    - Description: 유저가 특정 주식 종목을 자신의 잔고에 추가하거나, 매수/매도 거래를 잔고에 반영합니다.
+    - Request
+        - PUT
+            ```json
+            {
+                "type": "int",
+                "price": "int",
+                "quantity": "int"
+            }
+            ```
+    - Response
+        - Status: 200 OK
+            ```json
+            {
+                "message": "Update Success"
+            }
+            ```
+        - Status: 404 Not Found
+            ```json
+            {
+                "message": "User with Google id ‘<google_id>’ doesn’t exist."
+            }
+            ```
+        - Status: 404 Not Found
+            ```json
+            {
+                "message": "Stock with ticker ‘<ticker>’ doesn’t exist."
+            }
+            ```
+
+**4. Report**
+- Get weekly report
+    - Endpoint: `api/user/<string: google_id>/reports/<int: year>/<int: month>/<int: week>/`
+    - Description: 유저의 주간 리포트를 불러옵니다.
+    - Request
+        - GET
+            ```json
+            {}
+            ```
+    - Response
+        - Status: 200 OK
+            ```json
+            {}
+            ```
+        - Status: 404 Not Found
+            ```json
+            {
+                "message": "User with Google id ‘<google_id>’ doesn’t exist."
+            }
+            ```
+        - Status: 404 Not Found
+            ```json
+            {
+                "message": "No report for that week"
+            }
+            ```
+
+- Get monthly report
+    - Endpoint: `api/user/<string: google_id>/reports/<int: year>/<int: month>/`
+    - Description: 유저의 월간 리포트를 불러옵니다.
+    - Request
+        - GET
+            ```json
+            {}
+            ```
+    - Response
+        - Status: 200 OK
+            ```json
+            {}
+            ```
+        - Status: 404 Not Found
+            ```json
+            {
+                "message": "User with Google id ‘<google_id>’ doesn’t exist."
+            }
+            ```
+        - Status: 404 Not Found
+            ```json
+            {
+                "message": "No report for that month"
+            }
+            ```
+
+#### External Libraries ####
+- Database: PostgreSQL
 
 
 # Testing Plan (starting from Iteration 3)
