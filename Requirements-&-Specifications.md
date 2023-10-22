@@ -1,5 +1,6 @@
 # Document Revision History
 v1.0 - 2023.10.08 Initial version
+v1.1 - 2023.10.22 Competitive Landscape update, UI update, user stories update
 
 # Project Abstract
 &nbsp; EmoStocks is a supplementary mobile application designed to assist stock traders in making healthier, emotion-free investment decisions. Recognizing that maintaining records is essential for improving trading profitability, the app encourages users to reflect on their past trades, facilitating opportunities for feedback that can enhance future trading success. Users prone to emotional trading tendencies stand to benefit significantly from this app. EmoStocks starts by analyzing users' investment preferences through a brief initial survey, establishing default settings accordingly. Subsequently, users can record their trades twice daily, before market open and after market close. Users are encouraged to faithfully document their emotions, moods, and trade details each day. EmoStocks leverages this emotional data to generate weekly and monthly reports, providing users with valuable insights akin to a trading diary. Users can comfortably utilize EmoStocks for day-to-day trading while also receiving regular analytical reports to aid them in achieving successful trades based on their emotional history. Ultimately, EmoStocks aims to empower traders to make rational, data-driven decisions and cultivate a healthier approach to stock trading, free from emotional biases.
@@ -39,32 +40,6 @@ Job | Undergraduate student
 Goals | - Keeping records of each day’s investments (Priority: high) <br> - Relieve emotions and feelings felt while investing (Priority: medium) <br> - Convenient and emotional app use (Priority: medium)
 Explanation | &nbsp; Yujin is a student attending a four-year university in Seoul. After she started investing in stocks about three months ago, she gradually increased her investment amount and currently holds stocks worth about 5 million won. She pursues stable investments and owns several stocks in small amounts. She checks stock prices and places orders two or three times a day. She only uses mobile apps when investing in stocks. <br> &nbsp; Her ability to use IT devices is at an average level, having no problem installing and learning new apps.
 
-# Testing Plan (starting from Iteration 3)
-**1. Unit Testing & Integration Testing:**
-
-Framework:
-- Backend: Mocha & Chai: Mocha provides a test-running environment, while Chai offers various assertion styles.
-- Coverage Goals: Aim for at least 80% code coverage for both frontend and backend components.
-- Procedure: Integration Testing, create tests that cover the interaction between multiple units (e.g., function calls, data flow).
-
-**2. Acceptance Testing:**
-- User Case 1: User Registration & Login
-    - As a: new user,
-    - I want to: register and log in to the app,
-    - So that: I can use the personalized features of the app.
-- User Case 2: Recording Emotion Data
-    - As a: registered user,
-    - I want to: record my daily emotion state easily,
-    - So that: the app can analyze my emotion trends over time.
-- User Case 3: Viewing Investment Recommendations
-    - As a: registered user,
-    - I want to: receive and view personalized investment recommendations,
-    - So that: I can make informed investment decisions based on my emotion state.
-- User Case 4: Tracking Investment Performance
-    - As a: registered user,
-    - I want to: track the performance of my past investments,
-    - So that: I can understand how well I’ve done and learn from past decisions.
-
 ## Use Cases
 ### Use Case 1
 Actor | Park Jihun
@@ -100,6 +75,24 @@ Extensions | 1. Yujin does not select any of the five emojis. <br> &nbsp; 1) The
 - Scenario: A user checks a graph showing the relationship between emotions and return on investment in his monthly report.
 - User Acceptance Criteria: Given that a user is signed in and at the main page, when the user presses the “Report tab” button, then the user should see the most recent weekly report. If the user presses the “Monthly” button at the top of the screen, the user should see the most recent monthly report, which includes a graph that shows the relationship between emotions and return on investment.
 
+//Saving For later updates - later to be changed
+- Story 3: User Registration & Login
+    - As a: new user,
+    - I want to: register and log in to the app,
+    - So that: I can use the personalized features of the app.
+- Story 4: Recording Emotion Data
+    - As a: registered user,
+    - I want to: record my daily emotion state easily,
+    - So that: the app can analyze my emotion trends over time.
+- Story 5: Viewing Investment Recommendations
+    - As a: registered user,
+    - I want to: receive and view personalized investment recommendations,
+    - So that: I can make informed investment decisions based on my emotion state.
+- Story 6: Tracking Investment Performance
+    - As a: registered user,
+    - I want to: track the performance of my past investments,
+    - So that: I can understand how well I’ve done and learn from past decisions.
+
 
 # Non-functional Requirements
 
@@ -117,4 +110,5 @@ Extensions | 1. Yujin does not select any of the five emojis. <br> &nbsp; 1) The
 # User Interface Requirements
 
 ![UI - iter1 documentation](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/1fa13966-42d3-44e6-bdb0-85ce39d7fb1f)
+![UI - iter2 documentation](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/febcd324-3bd9-4e10-ad46-29af429116a3)
 
