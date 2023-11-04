@@ -3,6 +3,8 @@ v1.0 - 2023.10.08 Initial version
 
 v1.1 - 2023.10.22 Updated Competitive Landscape, User Interface, User Stories
 
+v1.2 - 2023.11.05 Added User Stories
+
 # Project Abstract
 &nbsp; EmoStocks is a supplementary mobile application designed to assist stock traders in making healthier, emotion-free investment decisions. Recognizing that maintaining records is essential for improving trading profitability, the app encourages users to reflect on their past trades, facilitating opportunities for feedback that can enhance future trading success. Users prone to emotional trading tendencies stand to benefit significantly from this app. EmoStocks starts by analyzing users' investment preferences through a brief initial survey, establishing default settings accordingly. Subsequently, users can record their trades twice daily, before market open and after market close. Users are encouraged to faithfully document their emotions, moods, and trade details each day. EmoStocks leverages this emotional data to generate weekly and monthly reports, providing users with valuable insights akin to a trading diary. Users can comfortably utilize EmoStocks for day-to-day trading while also receiving regular analytical reports to aid them in achieving successful trades based on their emotional history. Ultimately, EmoStocks aims to empower traders to make rational, data-driven decisions and cultivate a healthier approach to stock trading, free from emotional biases.
 
@@ -42,28 +44,28 @@ Goals | - Keeping records of each day’s investments (Priority: high) <br> - Re
 Explanation | &nbsp; Yujin is a student attending a four-year university in Seoul. After she started investing in stocks about three months ago, she gradually increased her investment amount and currently holds stocks worth about 5 million won. She pursues stable investments and owns several stocks in small amounts. She checks stock prices and places orders two or three times a day. She only uses mobile apps when investing in stocks. <br> &nbsp; Her ability to use IT devices is at an average level, having no problem installing and learning new apps.
 
 
-## User Stories
+## _User Stories_
 ### Story #1
 **As a new user, I want to sign up and create an account, so that I can start using the app.**
 - Scenario: A new user completes registration.
 - User Acceptance Criteria: Given that a user has not registered, when the user presses the “Sign Up” button and signs in with his Google account, then the user should see the information input screen. If the user fills all the required fields and presses the “Get started” button, then the user should see the main page which includes a calendar.
 
-### Story #2
+### _Story #2_
 **As a registered user, I want to record my current emotion, so that the app can analyze changes in my emotions and the resulting return on investment.**
 - Scenario: A user records his emotion.
 - User Acceptance Criteria: Given that a user is signed in and at the main page, when the user clicks on the blank space below today's date on the calendar, then the user should see an emotion record pop-up window. If the user selects an emotion, enters text, and presses the 'Record' button, then the pop-up window should close and the recorded emotion should be displayed on the calendar.
 
-### Story #3
+### _Story #3_
 **As a user who recorded today's emotions, I want to change the recorded emotions.**
 - Scenario: A user modifies recorded emotion.
 - User Acceptance Criteria: Given that a user is at the main page and has already recorded today’s emotion, when the user clicks on the recorded emotion below today's date on the calendar, then the user should see an emotion record pop-up window. If the user selects another emotion and presses the 'Record' button, then the pop-up window should close and the modified emotion should be displayed on the calendar.
 
-### Story #4
+### _Story #4_
 **As an investor who made a stock transaction today, I want to enter stock purchase records, so that I can update my stock balance.**
 - Scenario: A user enters a stock purchase record.
 - User Acceptance Criteria: Given that a user is on a screen for adding stock transaction details and does not have Samsung Electronics stocks in his balance, when the user selects Samsung Electronics from the search results and clicks the ‘Add Purchase Details’ button, then the purchase details entry screen should be displayed. If the user enters 69,000 won as the purchase price and 10 as the quantity, then 690,000 won of Samsung Electronics stock should be added to the user’s balance.
 
-### Story #5
+### _Story #5_
 **As a stock investor, I want to check my stock reports, so that I can get news and analysis related to my stock items that I own.**
 - Scenario: A user checks his stock report.
 - User Acceptance Criteria: Given that a user is signed in and at the main page, when the user presses the “Stock tab” button, then the user should see his stock balances as well as the stock report, which includes a summary of news and analysis about the user’s stocks.
@@ -112,7 +114,7 @@ Extensions | 1. Yujin does not select any of the five emojis. <br> &nbsp; 1) The
     - The system must ensure the accuracy and consistency of data at all times, implementing validation checks and constraints to prevent data corruption.
 
 
-# _User Interface Requirements_
+# User Interface Requirements
 
 ![UI - iter1 documentation](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/1fa13966-42d3-44e6-bdb0-85ce39d7fb1f)
 ![UI - iter2 documentation](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/febcd324-3bd9-4e10-ad46-29af429116a3)
