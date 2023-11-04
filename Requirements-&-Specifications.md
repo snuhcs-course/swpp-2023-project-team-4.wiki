@@ -9,7 +9,7 @@ v1.1 - 2023.10.22 Updated Competitive Landscape, User Interface, User Stories
 # Customer
 &nbsp; EmoStocks is targeting customers in the age range of 20 to 40 who are enthusiastic about stock trading, including students and working professionals. Specifically, our app is designed to cater to users who frequently engage in trading but experience significant fluctuations in their profitability, those who enjoy trading but do not maintain records or provide feedback on their past trades, and users who tend to trade emotionally and impulsively. These user segments are our primary focus for EmoStocks.
 
-# _Competitive Landscape_
+# Competitive Landscape
 
   | 도미노 | 주식일지 | EmoStocks
 -- | -- | -- | --
@@ -41,6 +41,39 @@ Job | Undergraduate student
 Goals | - Keeping records of each day’s investments (Priority: high) <br> - Relieve emotions and feelings felt while investing (Priority: medium) <br> - Convenient and emotional app use (Priority: medium)
 Explanation | &nbsp; Yujin is a student attending a four-year university in Seoul. After she started investing in stocks about three months ago, she gradually increased her investment amount and currently holds stocks worth about 5 million won. She pursues stable investments and owns several stocks in small amounts. She checks stock prices and places orders two or three times a day. She only uses mobile apps when investing in stocks. <br> &nbsp; Her ability to use IT devices is at an average level, having no problem installing and learning new apps.
 
+
+## User Stories
+### Story #1
+**As a new user, I want to sign up and create an account, so that I can start using the app.**
+- Scenario: A new user completes registration.
+- User Acceptance Criteria: Given that a user has not registered, when the user presses the “Sign Up” button and signs in with his Google account, then the user should see the information input screen. If the user fills all the required fields and presses the “Get started” button, then the user should see the main page which includes a calendar.
+
+### Story #2
+**As a registered user, I want to record my current emotion, so that the app can analyze changes in my emotions and the resulting return on investment.**
+- Scenario: A user records his emotion.
+- User Acceptance Criteria: Given that a user is signed in and at the main page, when the user clicks on the blank space below today's date on the calendar, then the user should see an emotion record pop-up window. If the user selects an emotion, enters text, and presses the 'Record' button, then the pop-up window should close and the recorded emotion should be displayed on the calendar.
+
+### Story #3
+**As a user who recorded today's emotions, I want to change the recorded emotions.**
+- Scenario: A user modifies recorded emotion.
+- User Acceptance Criteria: Given that a user is at the main page and has already recorded today’s emotion, when the user clicks on the recorded emotion below today's date on the calendar, then the user should see an emotion record pop-up window. If the user selects another emotion and presses the 'Record' button, then the pop-up window should close and the modified emotion should be displayed on the calendar.
+
+### Story #4
+**As an investor who made a stock transaction today, I want to enter stock purchase records, so that I can update my stock balance.**
+- Scenario: A user enters a stock purchase record.
+- User Acceptance Criteria: Given that a user is on a screen for adding stock transaction details and does not have Samsung Electronics stocks in his balance, when the user selects Samsung Electronics from the search results and clicks the ‘Add Purchase Details’ button, then the purchase details entry screen should be displayed. If the user enters 69,000 won as the purchase price and 10 as the quantity, then 690,000 won of Samsung Electronics stock should be added to the user’s balance.
+
+### Story #5
+**As a stock investor, I want to check my stock reports, so that I can get news and analysis related to my stock items that I own.**
+- Scenario: A user checks his stock report.
+- User Acceptance Criteria: Given that a user is signed in and at the main page, when the user presses the “Stock tab” button, then the user should see his stock balances as well as the stock report, which includes a summary of news and analysis about the user’s stocks.
+
+### Story #6
+**As a stock investor, I want to check my monthly investment report, so that I know how my emotions affect my investments.**
+- Scenario: A user checks a graph showing the relationship between emotions and return on investment in his monthly report.
+- User Acceptance Criteria: Given that a user is signed in and at the main page, when the user presses the “Report tab” button, then the user should see the most recent weekly report. If the user presses the “Monthly” button at the top of the screen, the user should see the most recent monthly report, which includes a graph that shows the relationship between emotions and return on investment.
+
+
 ## Use Cases
 ### Use Case 1
 Actor | Park Jihun
@@ -64,35 +97,6 @@ Failure end | Emotion is not recorded.
 Trigger | Yujin presses the blank space below today's date on the calendar.
 Main success scenario | 1. Yujin presses the blank space below today's date on the calendar. <br> 2. The system opens an emotion record window. <br> 3. Yujin selects one of five emojis in the window. <br> 4. The system activates the “Confirm” button. <br> 5. Yujin presses the “Confirm” button. <br> 6. The emotion is recorded successfully and the emotion record window disappears. The calendar on the main screen displays the emoji that Yujin selected under today's date.
 Extensions | 1. Yujin does not select any of the five emojis. <br> &nbsp; 1) The system does not activate the “Confirm” button. <br> 2. Yujin presses the cancel button. <br> &nbsp; 1) The system closes the emotion record window.
-
-## User Stories
-### Story #1
-**As a new user, I want to sign up and create an account, so that I can start using the app.**
-- Scenario: A new user completes registration.
-- User Acceptance Criteria: Given that a user has not registered, when the user presses the “Sign Up” button and signs in with his Google account, then the user should see the information input screen. If the user fills all the required fields and presses the “Get started” button, then the user should see the main page which includes a calendar.
-
-### Story #2
-**As a stock investor, I want to check my monthly investment report, so that I know how my emotions affect my investments.**
-- Scenario: A user checks a graph showing the relationship between emotions and return on investment in his monthly report.
-- User Acceptance Criteria: Given that a user is signed in and at the main page, when the user presses the “Report tab” button, then the user should see the most recent weekly report. If the user presses the “Monthly” button at the top of the screen, the user should see the most recent monthly report, which includes a graph that shows the relationship between emotions and return on investment.
-
-//Saving For later updates - later to be changed
-- _Story 3: User Registration & Login_
-    - _As a: new user,_
-    - _I want to: register and log in to the app,_
-    - _So that: I can use the personalized features of the app._
-- _Story 4: Recording Emotion Data_
-    - _As a: registered user,_
-    - _I want to: record my daily emotion state easily,_
-    - _So that: the app can analyze my emotion trends over time._
-- _Story 5: Viewing Investment Recommendations_
-    - _As a: registered user,_
-    - _I want to: receive and view personalized investment recommendations,_
-    - _So that: I can make informed investment decisions based on my emotion state._
-- _Story 6: Tracking Investment Performance_
-    - _As a: registered user,_
-    - _I want to: track the performance of my past investments,_
-    - _So that: I can understand how well I’ve done and learn from past decisions._
 
 
 # Non-functional Requirements
