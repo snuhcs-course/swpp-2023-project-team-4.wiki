@@ -280,7 +280,7 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
         - Status: 404 Not Found
 
 - _Get stock information by ticker_
-    - Endpoint: `api/stocks/<int: ticker>/`
+    - Endpoint: `stock/<int: ticker>/`
     - Description: 특정 주식 종목의 세부 정보를 불러옵니다.
     - Request
         - GET
