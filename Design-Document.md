@@ -307,7 +307,135 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
                 "message": "Stock with ticker ‘<ticker>’ doesn’t exist."
             }
             ```
+- _Get my_stock_history information_
+    - Endpoint: `mystock/`
+    - Description: 모든 주식 매매 기록 정보를 불러옵니다.
+    - Request
+        - GET <br> `Query: name=<string>`
+    - Response
+        - Status: 200 OK
+            ```json
+            {
+                [
+                    {
+                        "id": "int",
+                        "ticker": "int",
+                        "stock": "char",
+                        "user": "int",
+                        "price": "int",
+                        "transaction_type": "char",
+                        "quantity": "float"
+                    }, ...
+                ]
+            }
+            ```
+        - Status: 404 Not Found
 
+- _Get my_stock_history by ticker_
+    - Endpoint: `mystock/<int: ticker>/`
+    - Description: 특정 주식 종목의 history를 불러옵니다.
+    - Request
+        - GET
+            ```json
+            {}
+            ```
+    - Response
+        - Status: 200 OK
+            ```json
+            {
+                    {
+                        "id": "int",
+                        "ticker": "int",
+                        "stock": "char",
+                        "user": "int",
+                        "price": "int",
+                        "transaction_type": "char",
+                        "quantity": "float"
+                    }
+            }
+            ```
+        - Status: 404 Not Found
+            ```json
+            {
+                "message": "Stock with ticker ‘<ticker>’ doesn’t exist."
+            }
+            ```
+- _Create my_stock_history _
+    - Endpoint: `mystock/`
+    - Description: 주식 매매기록을 생성합니다.
+    - Request
+        - POST
+            ```json
+            {
+                    {
+                        "stock": "char",
+                        "user": "int",
+                        "price": "int",
+                        "transaction_type": "char",
+                        "quantity": "float"
+                    }
+            }
+            ```
+    - Response
+        - Status: 200 OK
+            ```json
+            {
+                    {
+                        "id": "int",
+                        "ticker": "int",
+                        "stock": "char",
+                        "user": "int",
+                        "price": "int",
+                        "transaction_type": "char",
+                        "quantity": "float"
+                    }
+            }
+            ```
+        - Status: 404 Not Found
+- _Update my_stock_history _
+    - Endpoint: `mystock/{id:int}`
+    - Description: 특정 주식 매매기록을 수정합니다.
+    - Request
+        - PUT
+            ```json
+            {
+                    {
+                        "stock": "char",
+                        "user": "int",
+                        "price": "int",
+                        "transaction_type": "char",
+                        "quantity": "float"
+                    }
+            }
+            ```
+    - Response
+        - Status: 200 OK
+            ```json
+            {
+                    {
+                        "id": "int",
+                        "ticker": "int",
+                        "stock": "char",
+                        "user": "int",
+                        "price": "int",
+                        "transaction_type": "char",
+                        "quantity": "float"
+                    }
+            }
+            ```
+        - Status: 404 Not Found
+- _Delete my_stock_history _
+    - Endpoint: `mystock/{id:int}`
+    - Description: 특정 주식 매매기록을 삭제합니다.
+    - Request
+        - Delete
+            ```json
+            {
+            }
+            ```
+    - Response
+        - Status: 200 OK
+        - Status: 404 Not Found
 - _User balance_
     - Endpoint: `api/user/<string: google_id>/stocks/`
     - Description: 유저의 주식 잔고를 불러옵니다.
