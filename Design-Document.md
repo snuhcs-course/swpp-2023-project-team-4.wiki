@@ -3,6 +3,8 @@ v1.0 - 2023.10.08 Initial version
 
 v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & External Libraries
 
+v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
+
 # System Design
 ## Frontend
 ### System Architecture
@@ -14,7 +16,7 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
 ### App Architecture
 ![flutter_frontend.png](https://firebasestorage.googleapis.com/v0/b/swpp-dev.appspot.com/o/frontend_architecture.png?alt=media&token=445210cc-c542-49bb-b81d-577b69858416&_gl=1*15mujyn*_ga*MTc4MDIxOTg1My4xNjcxMzUwMDk3*_ga_CW55HF8NVT*MTY5NjY0NzYwNS44LjEuMTY5NjY0Nzk5OS42MC4wLjA.)
 
-### _Class Diagram_
+### Class Diagram
 ![flutter_class_diagram.png](https://firebasestorage.googleapis.com/v0/b/swpp-dev.appspot.com/o/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA%202023-10-22%20%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE%203.05.42.png?alt=media&token=a62cf366-a8cb-4fd0-aed3-02f66d072478&_gl=1*1t2vtfl*_ga*MTc4MDIxOTg1My4xNjcxMzUwMDk3*_ga_CW55HF8NVT*MTY5Nzk1NDgyMC4xMC4xLjE2OTc5NTUwMTguMzcuMC4w)
 
 ### View
@@ -100,13 +102,14 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
     - Stores users’ emotional state records, investment decisions, and other relevant data.
     - Consider using SQL databases ‘MySQ’L for structured data, or NoSQL databases MongoDB for flexible data schema.
 
-### Class Diagrams and Data Models
-![image](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/39a62de4-cfa0-4a1f-b6fb-a98a92ef1830)
+### _Class Diagram_
+![class diagram (backend)](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/127812335/1ae12574-a4e0-42e2-b06e-1fe4ead73bc6)
+
 
 ### Implementation Details
 #### _APIs (Application Programming Interfaces)_ ####
 **_1. User Authentication_**
-- _Register_
+- Register
     - Endpoint: `api/user/signup/`
     - Request
         - POST
@@ -133,7 +136,7 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
             }
             ```
 
-- _Sign in_
+- Sign in
     - Endpoint: `api/user/signin/`
     - Request
         - POST
@@ -157,7 +160,7 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
             }
             ```
 
-- _Sign out_
+- Sign out
     - Endpoint: `api/user/signout/`
     - Request
         - POST
@@ -180,10 +183,35 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
             }
             ```
 
+- _Verify_
+    - Endpoint: `api/user/verify/`
+    - Request
+        - POST
+            ```json
+            {}
+            ```
+    - Response
+        - Status: 200 OK
+            ```json
+            {
+                "user_id": "int",
+                "google_id": "string",
+                "nickname": "string",
+            }
+            ```
+        - Status: 401 Unauthorized
+            ```json
+            {
+                "<error type>": [
+                    "<error message>"
+                ]
+            }
+            ```
+
 **_2. Emotion_**
 - _Get emotion data (for calendar)_
-    - Endpoint: `api/user/<string: google_id>/emotions/`
-    - Description: 유저의 최근 6개월간 감정 기록을 불러옵니다.
+    - Endpoint: `api/emotions/<int: year>/<int: month>/`
+    - Description: 유저의 감정 기록을 불러옵니다.
     - Request
         - GET
             ```json
@@ -193,29 +221,25 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
         - Status: 200 OK
             ```json
             {
-                "emotions_all": [
+                "emotions": [
                     {
-                        "year": "int",
-                        "month": "int",
-                        "emotions": [
-                            {
-                                "date": "int",
-                                "emotion": "int"
-                            }, ...
-                        ]
+                        "date": "int",
+                        "emotion": "int",
+                        "text": "string",
                     }, ...
                 ]
             }
             ```
 
 - _Record_
-    - Endpoint: `api/user/<string: google_id>/emotions/<int: year>/<int: month>/<int: date>/`
+    - Endpoint: `api/emotions/<int: year>/<int: month>/<int: day>/`
     - Description: 유저가 메인 화면의 달력을 통해 감정을 등록/수정/삭제합니다.
     - Request
         - PUT
             ```json
             {
-                "emotion": "int"
+                "emotion": "int",
+                "text": "string"
             }
             ```
         - DELETE
@@ -498,7 +522,7 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
 
 **_4. Report_**
 - _Get weekly report_
-    - Endpoint: `api/user/<string: google_id>/reports/<int: year>/<int: month>/<int: week>/`
+    - Endpoint: `api/reports/<int: year>/<int: month>/<int: week>/`
     - Description: 유저의 주간 리포트를 불러옵니다.
     - Request
         - GET
@@ -524,7 +548,7 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
             ```
 
 - _Get monthly report_
-    - _Endpoint: `api/user/<string: google_id>/reports/<int: year>/<int: month>/`_
+    - _Endpoint: `api/reports/<int: year>/<int: month>/`_
     - Description: 유저의 월간 리포트를 불러옵니다.
     - Request
         - GET
@@ -549,8 +573,8 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
             }
             ```
 
-#### _External Libraries_ ####
-- _Database: PostgreSQL_
+#### External Libraries ####
+- Database: PostgreSQL
 
 
 # Testing Plan (starting from Iteration 3)
