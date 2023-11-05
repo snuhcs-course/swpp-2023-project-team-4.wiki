@@ -117,5 +117,8 @@ Extensions | 1. Yujin does not select any of the five emojis. <br> &nbsp; 1) The
 # User Interface Requirements
 
 ![UI - iter1 documentation](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/1fa13966-42d3-44e6-bdb0-85ce39d7fb1f)
-![UI - iter2 documentation](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/febcd324-3bd9-4e10-ad46-29af429116a3)
+![image](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/0f0e3f7c-67d1-44f1-9c5f-b5eafcfbf72c)
+![image](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/24d251f3-8e55-4737-ab5b-9c2b20d32c91)
+
+
 
