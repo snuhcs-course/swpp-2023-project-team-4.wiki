@@ -257,7 +257,7 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
 
 **_3. Stock_**
 - _Get stock information by name_
-    - Endpoint: `api/stocks/`
+    - Endpoint: `stock/`
     - Description: 요청한 문자열이 종목 이름에 포함되어 있는 주식 종목들의 정보를 불러옵니다.
     - Request
         - GET <br> `Query: name=<string>`
@@ -265,12 +265,13 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
         - Status: 200 OK
             ```json
             {
-                "stocks": [
+                [
                     {
                         "ticker": "int",
                         "name": "string",
-                        "market": "int",
+                        "market_type": "char",
                         "current_price": "int",
+                        "closing_price": "int",
                         "fluctuation_rate": "float"
                     }, ...
                 ]
@@ -290,20 +291,14 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
         - Status: 200 OK
             ```json
             {
-                "name": "string",
-                "market": "int",
-                "current_price": "int",
-                "previous_close": "int",
-                "fluctuation_rate": "float",
-                "market_cap": "int",
-                "open": "int",
-                "low": "int",
-                "high": "int",
-                "low_52": "int",
-                "high_52": "int",
-                "volume": "int",
-                "per": "float",
-                "pbr": "float",
+                    {
+                        "ticker": "int",
+                        "name": "string",
+                        "market_type": "char",
+                        "current_price": "int",
+                        "closing_price": "int",
+                        "fluctuation_rate": "float"
+                    }
             }
             ```
         - Status: 404 Not Found
