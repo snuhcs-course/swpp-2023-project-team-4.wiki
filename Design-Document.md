@@ -5,6 +5,8 @@ v1.1 - 2023.10.22 Upload Frontend Class Diagram, Update API Documentation & Exte
 
 v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
 
+v1.3 - 2023.11.19 Update Testing Plan
+
 # System Design
 ## Frontend
 ### System Architecture
@@ -102,13 +104,13 @@ v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
     - Stores users’ emotional state records, investment decisions, and other relevant data.
     - Consider using SQL databases ‘MySQ’L for structured data, or NoSQL databases MongoDB for flexible data schema.
 
-### _Class Diagram_
+### Class Diagram
 ![class diagram (backend)](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/127812335/1ae12574-a4e0-42e2-b06e-1fe4ead73bc6)
 
 
 ### Implementation Details
-#### _APIs (Application Programming Interfaces)_ ####
-**_1. User Authentication_**
+#### APIs (Application Programming Interfaces) ####
+**1. User Authentication**
 - Register
     - Endpoint: `api/user/signup/`
     - Request
@@ -183,7 +185,7 @@ v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
             }
             ```
 
-- _Verify_
+- Verify
     - Endpoint: `api/user/verify/`
     - Request
         - POST
@@ -208,8 +210,8 @@ v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
             }
             ```
 
-**_2. Emotion_**
-- _Get emotion data (for calendar)_
+**2. Emotion**
+- Get emotion data (for calendar)
     - Endpoint: `api/emotions/<int: year>/<int: month>/`
     - Description: 유저의 감정 기록을 불러옵니다.
     - Request
@@ -231,7 +233,7 @@ v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
             }
             ```
 
-- _Record_
+- Record
     - Endpoint: `api/emotions/<int: year>/<int: month>/<int: day>/`
     - Description: 유저가 메인 화면의 달력을 통해 감정을 등록/수정/삭제합니다.
     - Request
@@ -279,8 +281,8 @@ v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
             }
             ```
 
-**_3. Stock_**
-- _Get stock information by name_
+**3. Stock**
+- Get stock information by name
     - Endpoint: `stock/`
     - Description: 요청한 문자열이 종목 이름에 포함되어 있는 주식 종목들의 정보를 불러옵니다.
     - Request
@@ -303,7 +305,7 @@ v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
             ```
         - Status: 404 Not Found
 
-- _Get stock information by ticker_
+- Get stock information by ticker
     - Endpoint: `stock/<int: ticker>/`
     - Description: 특정 주식 종목의 세부 정보를 불러옵니다.
     - Request
@@ -331,7 +333,7 @@ v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
                 "message": "Stock with ticker ‘<ticker>’ doesn’t exist."
             }
             ```
-- _Get my_stock_history information_
+- Get my_stock_history information
     - Endpoint: `mystock/`
     - Description: 모든 주식 매매 기록 정보를 불러옵니다.
     - Request
@@ -355,7 +357,7 @@ v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
             ```
         - Status: 404 Not Found
 
-- _Get my_stock_history by ticker_
+- Get my_stock_history by ticker
     - Endpoint: `mystock/<int: ticker>/`
     - Description: 특정 주식 종목의 history를 불러옵니다.
     - Request
@@ -384,7 +386,7 @@ v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
                 "message": "Stock with ticker ‘<ticker>’ doesn’t exist."
             }
             ```
-- _Create my_stock_history _
+- Create my_stock_history
     - Endpoint: `mystock/`
     - Description: 주식 매매기록을 생성합니다.
     - Request
@@ -416,7 +418,7 @@ v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
             }
             ```
         - Status: 404 Not Found
-- _Update my_stock_history _
+- Update my_stock_history
     - Endpoint: `mystock/{id:int}`
     - Description: 특정 주식 매매기록을 수정합니다.
     - Request
@@ -448,7 +450,7 @@ v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
             }
             ```
         - Status: 404 Not Found
-- _Delete my_stock_history _
+- Delete my_stock_history
     - Endpoint: `mystock/{id:int}`
     - Description: 특정 주식 매매기록을 삭제합니다.
     - Request
@@ -460,7 +462,7 @@ v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
     - Response
         - Status: 200 OK
         - Status: 404 Not Found
-- _User balance_
+- User balance
     - Endpoint: `api/user/<string: google_id>/stocks/`
     - Description: 유저의 주식 잔고를 불러옵니다.
     - Request
@@ -488,7 +490,7 @@ v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
             }
             ```
 
-- _User balance update_
+- User balance update
     - Endpoint: `api/user/<string: google_id>/stocks/<int: ticker>/`
     - Description: 유저가 특정 주식 종목을 자신의 잔고에 추가하거나, 매수/매도 거래를 잔고에 반영합니다.
     - Request
@@ -520,8 +522,8 @@ v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
             }
             ```
 
-**_4. Report_**
-- _Get weekly report_
+**4. Report**
+- Get weekly report
     - Endpoint: `api/reports/<int: year>/<int: month>/<int: week>/`
     - Description: 유저의 주간 리포트를 불러옵니다.
     - Request
@@ -547,8 +549,8 @@ v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
             }
             ```
 
-- _Get monthly report_
-    - _Endpoint: `api/reports/<int: year>/<int: month>/`_
+- Get monthly report
+    - Endpoint: `api/reports/<int: year>/<int: month>/`
     - Description: 유저의 월간 리포트를 불러옵니다.
     - Request
         - GET
@@ -577,12 +579,13 @@ v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
 - Database: PostgreSQL
 
 
-# Testing Plan (starting from Iteration 3)
+# _Testing Plan_
 **1. Unit Testing & Integration Testing:**
 
 Framework:
-- Backend: Mocha & Chai: Mocha provides a test-running environment, while Chai offers various assertion styles.
+- Backend: Django test framework
 - Coverage Goals: Aim for at least 80% code coverage for both frontend and backend components.
 - Procedure: Integration Testing, create tests that cover the interaction between multiple units (e.g., function calls, data flow).
 
 **2. Acceptance Testing:**
+[User stories](https://github.com/snuhcs-course/swpp-2023-project-team-4/wiki/Requirements-&-Specifications#user-stories)
