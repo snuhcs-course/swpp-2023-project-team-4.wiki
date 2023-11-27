@@ -105,7 +105,7 @@ v1.3 - 2023.11.19 Update Testing Plan
     - Consider using SQL databases ‘MySQ’L for structured data, or NoSQL databases MongoDB for flexible data schema.
 
 ### Class Diagram
-![class diagram (backend)](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/127812335/cf186398-c77a-44ef-b075-1d14b52c2b90)
+![class diagram (backend)](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/127812335/68334dff-98b0-4ef7-86fb-d4a6b75f143e)
 
 
 ### Implementation Details
