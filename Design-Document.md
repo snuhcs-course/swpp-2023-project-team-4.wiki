@@ -633,7 +633,7 @@ We conducted an experiment to see if economic-related content associations could
 3. We checked if there was a divergence in similarity values between original/replacement/deletion vectors for the same company name.
 4. A matrix was created by calculating the similarity of one article's vector with the vectors of other articles.
 
-# _Design Patterns_
+# Design Patterns
 
 ## Frontend
 * Abstract Factory
@@ -644,7 +644,7 @@ We conducted an experiment to see if economic-related content associations could
 * TBD
 
 
-# _Testing Plan_
+# Testing Plan
 
 #### External Libraries ####
 - Database: PostgreSQL
