@@ -94,7 +94,8 @@ v1.4 - 2023.11.28 Update Frontend Class Diagram
 
 ## Backend
 ### System Architecture
-![image](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/55523393/19439c71-9f33-4e11-b89d-0b7507517fcf)
+![System Architecture](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/76159480/8c82f491-6db3-4066-a753-228fa8e532bd)
+
 - Controller (Server-Side Logic):
     - Processes requests from the client, executes business logic, interacts with the model, and sends back the response.
     - Implement using backend frameworks ‘Django’.
