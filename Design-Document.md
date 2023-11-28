@@ -12,6 +12,7 @@ v1.4 - 2023.11.28 Update on
 * Backend Class disagrm
 * ML Deploy
 * UI Demo
+* Design Patterns
 
 # System Design
 ## Frontend
