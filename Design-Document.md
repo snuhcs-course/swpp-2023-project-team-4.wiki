@@ -10,6 +10,8 @@ v1.3 - 2023.11.19 Update Testing Plan
 v1.4 - 2023.11.28 Update on
 * Frontend Class diagram
 * Backend Class disagrm
+* ML Deploy
+* UI Demo
 
 # System Design
 ## Frontend
