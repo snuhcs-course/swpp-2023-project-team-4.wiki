@@ -94,7 +94,9 @@ v1.4 - 2023.11.28 Update Frontend Class Diagram
 
 ## Backend
 ### System Architecture
-![System Architecture](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/76159480/8c82f491-6db3-4066-a753-228fa8e532bd)
+![System Architecture]
+![System Architecture2](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/76159480/2383a5f2-a394-4d7f-93fc-decf593054f1)
+
 
 - Controller (Server-Side Logic):
     - Processes requests from the client, executes business logic, interacts with the model, and sends back the response.
@@ -577,6 +579,34 @@ v1.4 - 2023.11.28 Update Frontend Class Diagram
                 "message": "No report for that month"
             }
             ```
+
+# _ML Deploy_
+**Step 1. Extracting Keywords**
+The stock report texts are about the process of extracting essential data (labels) from an unlabeled summary. It involves extracting the top five keywords using keyword extraction algorithms for creating good summaries. Although extracting summaries on a sentence level was considered, keyword-level extractive summary is more suitable for this project since important content in an article is often scattered.
+
+Choosing a keyword extraction algorithm is a complex issue requiring justification. It necessitates creating a dataset for uniform training and defining quantitative metrics to compare algorithm performance. Code optimization to enhance each algorithm's performance is also needed.
+
+Our group did some experiment about extracting keyword, and we chose KeyBERT.
+KEYBERT IS a keyword extraction algorithm using BERT for text embedding, extracts keywords considering the overall content of a document and distinguishes between top and bottom keywords through context understanding. Its high keyword extraction accuracy is a key advantage. However, it requires a large amount of data for model training and takes a long time to train. The method of extracting keywords using KeyBERT is as follows:
+
+1. Represent at the document level through document embeddings extracted by BERT.
+2. Represent at the phrase level using word embeddings for N-gram words/phrases and BERT.
+3. Find the most similar words/phrases to the document using cosine similarity.
+   - Here, one can use MMR or Max Sum Similarity methods.
+4. Extract words/phrases that best describe the entire document.
+   - MMR adjusts the diversity and relevance of search results in search engines, minimizing redundancy and maximizing diversity in text summarization. It involves repeatedly selecting new candidates that are similar to the document but not to already selected keywords.
+
+The reason for the experiment with MMR:
+MMR was used because it calculates document similarity using cosine similarity between vectors. It was chosen to adjust the diversity and relevance of search results related to text searches in search engines, avoiding redundancy of keywords with similar meanings in simple distance-based approaches. MMR minimizes redundancy and maximizes diversity in text summarization. The process involves repeatedly selecting new candidates that are similar to the document but different from already chosen keywords.
+
+Experiment method:
+1. Select the most similar keyword to the document.
+2. Repeatedly choose new candidates that are similar to the document and not similar to the already selected keywords.
+3. Generate five diverse keywords with high diversity values.
+
+Experiment result:
+Extracting keywords using MMR did not always include all five keywords in the summary, resulting in a performance of only 0.622. MMR tended to select frequently occurring words in the article body without understanding the context.
+
 
 #### External Libraries ####
 - Database: PostgreSQL
