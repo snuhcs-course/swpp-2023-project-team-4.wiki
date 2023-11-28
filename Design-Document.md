@@ -629,11 +629,15 @@ We conducted an experiment to see if economic-related content associations could
 3. We checked if there was a divergence in similarity values between original/replacement/deletion vectors for the same company name.
 4. A matrix was created by calculating the similarity of one article's vector with the vectors of other articles.
 
+
+
+
+# _Testing Plan_
+
 #### External Libraries ####
 - Database: PostgreSQL
 
 
-# _Testing Plan_
 **1. Unit Testing & Integration Testing:**
 
 Framework:
