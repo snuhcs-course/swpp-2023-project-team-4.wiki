@@ -7,7 +7,9 @@ v1.2 - 2023.11.05 Update Backend Class Diagram & API Documentation
 
 v1.3 - 2023.11.19 Update Testing Plan
 
-v1.4 - 2023.11.28 Update * Frontend class diagram * Backend class diagram 
+v1.4 - 2023.11.28 Update on
+* Frontend Class diagram
+* Backend Class disagrm
 
 # System Design
 ## Frontend
