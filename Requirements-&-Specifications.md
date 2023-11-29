@@ -76,9 +76,9 @@ Explanation | &nbsp; Yujin is a student attending a four-year university in Seou
 - User Acceptance Criteria: Given that a user is signed in and at the main page, when the user presses the “Stock tab” button, then the user should see his stock balances as well as the stock report, which includes a summary of news and analysis about the user’s stocks.
 
 ### Story #6
-**As a stock investor, I want to check my monthly investment report, so that I know how my emotions affect my investments.**
-- Scenario: A user checks a graph showing the relationship between emotions and return on investment in his monthly report.
-- User Acceptance Criteria: Given that a user is signed in and at the main page, when the user presses the “Report tab” button, then the user should see the most recent weekly report. If the user presses the “Monthly” button at the top of the screen, the user should see the most recent monthly report, which includes a graph that shows the relationship between emotions and return on investment.
+**As a stock investor, I want to check my investment weekly report, so that I know how my emotions affect my investments.**
+- Scenario: A user checks a graph showing the relationship between emotions and return on investment in his weekly report.
+- User Acceptance Criteria: Given that a user is signed in and at the main page, when the user presses the “Report tab” button, then the user should see the most recent weekly report. 
 
 
 ## Use Cases
