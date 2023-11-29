@@ -667,6 +667,9 @@ Framework:
 - Backend: Django test framework
 - Coverage Goals: Aim for at least 80% code coverage for both frontend and backend components.
 - Procedure: Integration Testing, create tests that cover the interaction between multiple units (e.g., function calls, data flow).
+<img width="512" alt="Screenshot 2023-11-29 at 8 39 45 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/76159480/689b7906-c536-46c7-ab02-7dba1bddad7f">
+
+
 
 **2. Acceptance Testing:**
 [User stories](https://github.com/snuhcs-course/swpp-2023-project-team-4/wiki/Requirements-&-Specifications#user-stories)
