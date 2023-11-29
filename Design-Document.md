@@ -14,6 +14,10 @@ v1.4 - 2023.11.28 Update on
 * UI Demo
 * Design Patterns
 
+v1.5 - 2023.11.29 Update on
+* UnitTesting
+* Update about Design Patterns
+
 # System Design
 ## Frontend
 ### System Architecture
