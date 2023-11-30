@@ -50,6 +50,8 @@ Explanation | &nbsp; Yujin is a student attending a four-year university in Seou
 
 ## _User Stories_
 **_User stories to be evaluated during UAT: 1, 2, 4, 5, 6_**
+[UAT Sheet Link](https://docs.google.com/spreadsheets/d/16ZIhVTmPGh5m2s08d3DCOW2hX8pbc6lYZYCuvkN4kBQ/edit#gid=351641391)
+
 ### Story #1
 **As a new user, I want to sign up and create an account, so that I can start using the app.**
 - Scenario: A new user completes registration.
