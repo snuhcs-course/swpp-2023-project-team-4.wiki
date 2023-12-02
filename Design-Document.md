@@ -21,7 +21,9 @@ v1.5 - 2023.11.29 Update on
 # System Design
 ## Frontend
 ### System Architecture
-![flutter_firebase_django.png](https://firebasestorage.googleapis.com/v0/b/swpp-dev.appspot.com/o/flutter_firebase_django.png?alt=media&token=b3c4f42c-8e3e-4314-bfe4-410053176d28&_gl=1*1opc7gl*_ga*MTc4MDIxOTg1My4xNjcxMzUwMDk3*_ga_CW55HF8NVT*MTY5NjY0NzYwNS44LjEuMTY5NjY0NzczOC42MC4wLjA.)
+![flutter_firebase_django.png]
+<img width="807" alt="Screenshot 2023-12-02 at 11 48 07 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/76159480/c88ee3be-528b-4c77-a2b1-795eb5155e16">
+
 
 ### Implementation Details
 ![flutter_compose.png](https://firebasestorage.googleapis.com/v0/b/swpp-dev.appspot.com/o/frontend_compose.png?alt=media&token=137b7bcd-b3ff-4a98-b625-a77622e9b33b&_gl=1*1sqs7g4*_ga*MTc4MDIxOTg1My4xNjcxMzUwMDk3*_ga_CW55HF8NVT*MTY5NjY0NzYwNS44LjEuMTY5NjY0ODA4Mi42MC4wLjA.)
