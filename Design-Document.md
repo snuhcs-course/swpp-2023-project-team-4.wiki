@@ -21,7 +21,6 @@ v1.5 - 2023.11.29 Update on
 # System Design
 ## Frontend
 ### System Architecture
-![flutter_firebase_django.png]
 <img width="807" alt="Screenshot 2023-12-02 at 11 48 07 PM" src="https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/76159480/c88ee3be-528b-4c77-a2b1-795eb5155e16">
 
 
