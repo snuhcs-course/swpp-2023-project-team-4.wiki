@@ -17,6 +17,7 @@ v1.4 - 2023.11.28 Update on
 v1.5 - 2023.11.29 Update on
 * UnitTesting
 * Update about Design Patterns
+* API Documentation
 
 # System Design
 ## Frontend
@@ -30,7 +31,7 @@ v1.5 - 2023.11.29 Update on
 ### App Architecture
 ![flutter_frontend.png](https://firebasestorage.googleapis.com/v0/b/swpp-dev.appspot.com/o/frontend_architecture.png?alt=media&token=445210cc-c542-49bb-b81d-577b69858416&_gl=1*15mujyn*_ga*MTc4MDIxOTg1My4xNjcxMzUwMDk3*_ga_CW55HF8NVT*MTY5NjY0NzYwNS44LjEuMTY5NjY0Nzk5OS42MC4wLjA.)
 
-### Class Diagram
+### _Class Diagram_
 <img width="737" alt="스크린샷 2023-11-28 오전 10 41 57" src="https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/110145227/8c698d45-8457-4816-b5a1-76482daaf137">
 
 ### View
@@ -124,7 +125,7 @@ v1.5 - 2023.11.29 Update on
 
 
 ### Implementation Details
-#### APIs (Application Programming Interfaces) ####
+#### _APIs (Application Programming Interfaces)_ ####
 **1. User Authentication**
 - Register
     - Endpoint: `api/user/signup/`
@@ -226,9 +227,9 @@ v1.5 - 2023.11.29 Update on
             ```
 
 **2. Emotion**
-- Get emotion data (for calendar)
+- Get emotion data by month (for calendar)
     - Endpoint: `api/emotions/<int: year>/<int: month>/`
-    - Description: 유저의 감정 기록을 불러옵니다.
+    - Description: 유저의 월별 감정 기록을 불러옵니다.
     - Request
         - GET
             ```json
@@ -246,6 +247,25 @@ v1.5 - 2023.11.29 Update on
                     }, ...
                 ]
             }
+            ```
+
+- Get emotion data by range (for report)
+    - Endpoint: `api/emotions/`
+    - Description: 유저의 지정한 날짜 범위의 감정 기록을 불러옵니다.
+    - Request
+        - GET <br> `Query: sdate=<string(ex: 2023-12-03)>&edate=<string>`
+    - Response
+        - Status: 200 OK
+            ```json
+            [
+                {
+                    "id": "int",
+                    "date": "string",
+                    "value": "int",
+                    "text": "string",
+                    "user": "list",
+                }, ...
+            ]
             ```
 
 - Record
@@ -590,7 +610,7 @@ v1.5 - 2023.11.29 Update on
             }
             ```
 
-# ML Deploy
+# _ML Deploy_
 ## Step 1. Extracting Keywords
 The stock report texts are about the process of extracting essential data (labels) from an unlabeled summary. It involves extracting the top five keywords using keyword extraction algorithms for creating good summaries. Although extracting summaries on a sentence level was considered, keyword-level extractive summary is more suitable for this project since important content in an article is often scattered.
 
@@ -639,7 +659,7 @@ We conducted an experiment to see if economic-related content associations could
 3. We checked if there was a divergence in similarity values between original/replacement/deletion vectors for the same company name.
 4. A matrix was created by calculating the similarity of one article's vector with the vectors of other articles.
 
-# Design Patterns
+# _Design Patterns_
 
 ## Frontend
 * Abstract Factory Pattern:
@@ -657,7 +677,7 @@ Loose Coupling: The subjects and observers are loosely coupled. The subject does
 * The 'Factory' pattern. There are only two types of users in our app: regular users and administrators (superusers), but this may change during the process of developing and servicing the app. For example, a special user who manages only the stock database may be needed. Therefore, we decided to apply the Factory method pattern to the code that creates users. Django's authentication system provides a class called BaseUserManager that contains a factory method that creates User objects. We created a class called UserManager that inherits BaseUserManager, through which we can create user or superuser objects.
 
 
-# Testing Plan
+# _Testing Plan_
 
 #### External Libraries ####
 - Database: PostgreSQL
