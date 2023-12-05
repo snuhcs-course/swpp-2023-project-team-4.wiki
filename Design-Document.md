@@ -497,8 +497,34 @@ v1.5 - 2023.11.29 Update on
     - Response
         - Status: 200 OK
         - Status: 404 Not Found
+
+- Get my_stock_history information by date 
+    - Endpoint: `mystock/?year=<int>&month=<int>&day=<int>`
+    - Description: 날짜별 주식 종목의 history를 불러옵니다.
+    - Request
+        - GET
+            ```json
+            {}
+            ```
+    - Response
+        - Status: 200 OK
+            ```json
+            {
+                    {
+                        "id": "int",
+                        "ticker": "int",
+                        "stock": "char",
+                        "user": "int",
+                        "price": "int",
+                        "transaction_type": "char",
+                        "quantity": "float"
+                    }
+            }
+            ```
+        - Status: 404 Not Found
+
 - User balance
-    - Endpoint: `api/user/<string: google_id>/stocks/`
+    - Endpoint: `balance/`
     - Description: 유저의 주식 잔고를 불러옵니다.
     - Request
         - GET
@@ -509,13 +535,12 @@ v1.5 - 2023.11.29 Update on
         - Status: 200 OK
             ```json
             {
-                "stocks": [
                     {
                         "ticker": "int",
-                        "average_price": "int",
-                        "quantity": "int"
+                        "balance": "int",
+                        "quantity": "int",
+                        "return": "int",
                     }, ...
-                ]
             }
             ```
         - Status: 404 Not Found
@@ -524,43 +549,9 @@ v1.5 - 2023.11.29 Update on
                 "message": "User with Google id ‘<google_id>’ doesn’t exist."
             }
             ```
-
-- User balance update
-    - Endpoint: `api/user/<string: google_id>/stocks/<int: ticker>/`
-    - Description: 유저가 특정 주식 종목을 자신의 잔고에 추가하거나, 매수/매도 거래를 잔고에 반영합니다.
-    - Request
-        - PUT
-            ```json
-            {
-                "type": "int",
-                "price": "int",
-                "quantity": "int"
-            }
-            ```
-    - Response
-        - Status: 200 OK
-            ```json
-            {
-                "message": "Update Success"
-            }
-            ```
-        - Status: 404 Not Found
-            ```json
-            {
-                "message": "User with Google id ‘<google_id>’ doesn’t exist."
-            }
-            ```
-        - Status: 404 Not Found
-            ```json
-            {
-                "message": "Stock with ticker ‘<ticker>’ doesn’t exist."
-            }
-            ```
-
-**4. Report**
-- Get weekly report
-    - Endpoint: `api/reports/<int: year>/<int: month>/<int: week>/`
-    - Description: 유저의 주간 리포트를 불러옵니다.
+- Get my_stock_history information by date
+    - Endpoint: `balance/return_rate/?sdate=%Y-%m-%d&edate=%Y-%m-%d`
+    - Description: 감정별 수익률 계산.
     - Request
         - GET
             ```json
@@ -569,7 +560,39 @@ v1.5 - 2023.11.29 Update on
     - Response
         - Status: 200 OK
             ```json
+            {
+                    {
+                        "emotion": "int",
+                        "net_price": "int",
+                        "total_price": "int",
+                        "return_rate": "int",
+                    }, ...
+            }
+            ```
+        - Status: 404 Not Found
+            ```json
+            {
+                "message": "User with Google id ‘<google_id>’ doesn’t exist."
+            }
+            ```
+
+**4. Report**
+- Get weekly report
+    - Endpoint: `report/`
+    - Description: 유저가 보유한 주식의 최신 리포트를 불러옵니다.
+    - Request
+        - GET
+            ```json
             {}
+            ```
+    - Response
+            ```json
+            {
+                    {
+                        "title": "string",
+                        "body": "string",
+                    }
+            }
             ```
         - Status: 404 Not Found
             ```json
@@ -581,32 +604,6 @@ v1.5 - 2023.11.29 Update on
             ```json
             {
                 "message": "No report for that week"
-            }
-            ```
-
-- Get monthly report
-    - Endpoint: `api/reports/<int: year>/<int: month>/`
-    - Description: 유저의 월간 리포트를 불러옵니다.
-    - Request
-        - GET
-            ```json
-            {}
-            ```
-    - Response
-        - Status: 200 OK
-            ```json
-            {}
-            ```
-        - Status: 404 Not Found
-            ```json
-            {
-                "message": "User with Google id ‘<google_id>’ doesn’t exist."
-            }
-            ```
-        - Status: 404 Not Found
-            ```json
-            {
-                "message": "No report for that month"
             }
             ```
 
