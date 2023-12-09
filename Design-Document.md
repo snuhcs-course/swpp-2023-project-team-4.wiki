@@ -656,6 +656,48 @@ We conducted an experiment to see if economic-related content associations could
 3. We checked if there was a divergence in similarity values between original/replacement/deletion vectors for the same company name.
 4. A matrix was created by calculating the similarity of one article's vector with the vectors of other articles.
 
+## Step 4. Implementing to our server 
+Certainly! Here's a detailed explanation of the steps involved in your process of using a Google Cloud instance for machine learning (ML) model execution and report generation for EmoStocks, as well as the transfer of those reports to your own database:
+
+1. **Set Up Google Cloud Instance:**
+   - Initialize a new virtual machine (VM) instance on Google Cloud Platform (GCP).
+   - Configure the instance with the necessary computing resources (CPU, RAM, etc.) and operating system.
+   - Install all the required dependencies, such as Python, libraries for ML, and any specific packages needed by your ML model.
+
+2. **Deploy ML Model:**
+   - Transfer your ML model files to the Google Cloud instance using secure copy protocol (SCP) or through direct upload in the GCP console.
+   - Set up the environment within the instance to run your ML model. This could involve setting up a virtual environment, installing additional dependencies, and configuring system variables.
+
+3. **Crawl Reports:**
+   - Implement a web crawling script on the instance that is capable of fetching new stock reports from various sources.
+   - Schedule the crawling script to run at regular intervals to ensure you get the most recent data. This can be done using cron jobs in a Linux environment.
+
+4. **Run the ML Model:**
+   - Process the crawled stock reports with your ML model. The model will analyze the reports and potentially assess the impact of various factors on stock performance, including emotional sentiment.
+   - The output of this model run would be the EmoStock report, which includes insights and analytics derived from the crawled data.
+
+5. **Save EmoStock Report:**
+   - Store the generated EmoStock reports within the file system of the Google Cloud instance.
+   - Ensure that the reports are stored in a secure and organized manner, potentially within a specific directory designated for these reports.
+
+6. **Transfer Reports to EmoStocks DB:**
+   - When your EmoStocks database requires the new reports, initiate an SCP command from your server to the Google Cloud instance.
+   - Authenticate securely with the Google Cloud instance using SSH keys or other secure methods.
+   - Pull the required reports from the Google instance to your database server. Ensure this process is secure and encrypted to prevent any unauthorized access to the data during transfer.
+
+7. **Database Update:**
+   - Once the reports are transferred, your database system will ingest and process them.
+   - Update your database with the new report data, ensuring that any necessary data transformation or integration is performed.
+   - Your application can now access the latest EmoStock reports for further presentation or analytics.
+
+8. **Automation and Monitoring:**
+   - Automate the process of generating and transferring reports as much as possible to reduce manual intervention and to ensure timely updates.
+   - Set up monitoring and alerting on both the Google Cloud instance and your own server to be notified of any failures or issues in the report generation or transfer process.
+
+9. **Security and Compliance:**
+   - Regularly review the security settings of both the Google Cloud instance and your own server, making sure that only authorized processes and users have access to the EmoStock reports.
+   - Ensure that your data handling practices comply with relevant data protection regulations.
+
 # _Design Patterns_
 
 ## Frontend
