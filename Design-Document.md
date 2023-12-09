@@ -108,7 +108,7 @@ v1.6 2023.12.10 Update on
 
 ## Backend
 ### System Architecture
-![System Architecture]
+
 ![System Architecture2](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/76159480/2383a5f2-a394-4d7f-93fc-decf593054f1)
 
 
