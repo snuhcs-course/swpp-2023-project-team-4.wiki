@@ -582,7 +582,7 @@ v1.6 2023.12.10 Update on
 **4. Report**
 - Get weekly report
     - Endpoint: `report/`
-    - Description: 유저가 보유한 주식의 최신 리포트를 불러옵니다.
+    - Description: 유저가 보유한 주식의 최신 리포트를 불러옵니다. (만약 보유 주식 관련 리포트가 존재하지 않는다면, 시가총액 top 5 종목에 대한 최신 리포트를 불러옵니다.)
     - Request
         - GET
             ```json
@@ -594,7 +594,7 @@ v1.6 2023.12.10 Update on
                     {
                         "title": "string",
                         "body": "string",
-                    }
+                    },
             }
             ```
         - Status: 404 Not Found
