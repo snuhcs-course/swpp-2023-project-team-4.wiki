@@ -9,7 +9,7 @@ v1.3 - 2023.11.19 Update Testing Plan
 
 v1.4 - 2023.11.28 Update on
 * Frontend Class diagram
-* Backend Class disagrm
+* Backend Class diagram
 * ML Deploy
 * UI Demo
 * Design Patterns
@@ -18,6 +18,9 @@ v1.5 - 2023.11.29 Update on
 * UnitTesting
 * Update about Design Patterns
 * API Documentation
+
+v1.6 2023.12.10 Update on
+* Backend Class Diagram
 
 # System Design
 ## Frontend
@@ -121,7 +124,7 @@ v1.5 - 2023.11.29 Update on
     - Consider using SQL databases ‘MySQ’L for structured data, or NoSQL databases MongoDB for flexible data schema.
 
 ### Class Diagram
-![class diagram (backend)](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/127812335/68334dff-98b0-4ef7-86fb-d4a6b75f143e)
+![class diagram (backend)](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/127812335/4562c7aa-23ea-4edd-bb2d-7f741017d772)
 
 
 ### Implementation Details
