@@ -661,16 +661,16 @@ Certainly! Here's a detailed explanation of the steps involved in your process o
 
 1. **Set Up Google Cloud Instance:**
    - Initialize a new virtual machine (VM) instance on Google Cloud Platform (GCP).
-   - Configure the instance with the necessary computing resources (CPU, RAM, etc.) and operating system.
-   - Install all the required dependencies, such as Python, libraries for ML, and any specific packages needed by your ML model.
+   - Configure the instance with the necessary computing resources.
+   - Install all the required dependencies Python, libraries for ML, and any specific packages needed by our ML model.
 
 2. **Deploy ML Model:**
-   - Transfer your ML model files to the Google Cloud instance using secure copy protocol (SCP) or through direct upload in the GCP console.
-   - Set up the environment within the instance to run your ML model. This could involve setting up a virtual environment, installing additional dependencies, and configuring system variables.
+   - Transfer ML model files to the Google Cloud instance through direct upload in the GCP console.
+   - Set up the environment within the instance to run ML model. This could involve setting up a virtual environment, installing additional dependencies, and configuring system variables.
 
 3. **Crawl Reports:**
    - Implement a web crawling script on the instance that is capable of fetching new stock reports from various sources.
-   - Schedule the crawling script to run at regular intervals to ensure you get the most recent data. This can be done using cron jobs in a Linux environment.
+   - Schedule the crawling script to run at regular intervals to ensure you get the most recent data. 
 
 4. **Run the ML Model:**
    - Process the crawled stock reports with your ML model. The model will analyze the reports and potentially assess the impact of various factors on stock performance, including emotional sentiment.
@@ -692,10 +692,9 @@ Certainly! Here's a detailed explanation of the steps involved in your process o
 
 8. **Automation and Monitoring:**
    - Automate the process of generating and transferring reports as much as possible to reduce manual intervention and to ensure timely updates.
-   - Set up monitoring and alerting on both the Google Cloud instance and your own server to be notified of any failures or issues in the report generation or transfer process.
 
 9. **Security and Compliance:**
-   - Regularly review the security settings of both the Google Cloud instance and your own server, making sure that only authorized processes and users have access to the EmoStock reports.
+   - Regularly review the security settings of both the Google Cloud instance and Emostock server, making sure that only authorized processes and users have access to the EmoStock reports.
    - Ensure that your data handling practices comply with relevant data protection regulations.
 
 # _Design Patterns_
