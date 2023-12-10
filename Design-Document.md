@@ -712,10 +712,46 @@ Dynamic Interaction: Allows for a dynamic and flexible way to handle communicati
 Real-Time Updates: Facilitates real-time updates in a way that when the state of one object changes, all its dependents are notified automatically. This is ideal for responsive user interfaces.
 Loose Coupling: The subjects and observers are loosely coupled. The subject doesn't need to know anything about the observers, thereby making the components easily reusable and extensible.
 
+**What patterns does your team implement in your project code?**
+Frontend: implements two core design patterns in our project code: the Abstract Factory Pattern and the Observer Pattern.
+**Where are the patterns implemented in the code?**
+The Abstract Factory Pattern is implemented in the core module of our application where objects are created. This pattern is used whenever the application needs to instantiate families of related objects, ensuring they are compatible with each other.
+The Observer Pattern is implemented in the UI module of our application. It's used to handle the dynamic interactions between the application state and the user interface, such that any changes in the underlying data model are reflected in the UI in real-time.
+**Why does your team implement the patterns?**
+We implement the Abstract Factory Pattern to encapsulate the object creation logic, making our codebase more organized and consistent. This pattern helps avoid conditional statements scattered throughout the application for object creation and instead centralizes the creation logic in one place.
+The Observer Pattern is implemented to establish a well-defined communication protocol between the application's state and its UI. This enables a push-based notification mechanism where changes in the application state are automatically propagated to the UI components that need to reflect these changes.
+**For what purpose (benefit) does your team implement the patterns?**
+The Abstract Factory Pattern is implemented for its benefits in consistency and reliability in object creation. It allows our application to remain flexible to changes, such as introducing new object families without altering existing code, thus promoting scalability.
+The Observer Pattern is used primarily for its benefits in creating dynamic and responsive user interfaces. It allows us to update the UI in real-time as the application state changes, ensuring that the user is always presented with the most up-to-date information. Moreover, by decoupling the subjects and observers, we enhance the reusability and extensibility of our UI components.
+Both patterns collectively contribute to a codebase that is robust, maintainable, and adaptable to future requirements or changes in technology.
+**Class diagram explaining the patterns with your code (Simply).**
+I have chose abstract factory, observer design patterns because while using them, I didn’t have to change any of my class diagram. It fits wells, and I have applied before actually thinking about using the design patterns.
+
 ## Backend 
 * The 'Composite' pattern belongs to the 'Structural Patterns' category and is designed to organize objects into a tree structure. This allows individual objects and composite objects (grouped objects) to be treated uniformly. In the given model, the Stock model is structured based on base classes like BaseModel or TimestampModel. BaseModel and TimestampModel are used to form the larger structure of the Stock model, resembling the idea of the Composite pattern, which aims to combine and configure objects. The purpose of the Composite pattern is to manipulate objects in a consistent manner and to treat single and composite objects indistinguishably. Therefore, the structure of the Stock model based on BaseModel and TimestampModel in the given model can have a structure similar to the Composite design pattern.
 
 * The 'Factory' pattern. There are only two types of users in our app: regular users and administrators (superusers), but this may change during the process of developing and servicing the app. For example, a special user who manages only the stock database may be needed. Therefore, we decided to apply the Factory method pattern to the code that creates users. Django's authentication system provides a class called BaseUserManager that contains a factory method that creates User objects. We created a class called UserManager that inherits BaseUserManager, through which we can create user or superuser objects.
+
+**What patterns does your team implement in your project code?**
+In the backend of our project, we implement the Composite Pattern for structuring our models and the Factory Method Pattern for user object creation.
+**Where are the patterns implemented in the code?**
+The Composite Pattern is implemented within our model architecture. Specifically, it's used in the Stock model, which inherits behaviours and attributes from base classes like `BaseModel` and `TimestampModel`. These base classes provide a common interface and shared functionality, allowing us to treat all related objects uniformly.
+The Factory Pattern is applied in the user management part of our code, where we handle the creation of different types of user accounts. We have a custom `UserManager` class that extends Django's `BaseUserManager`, providing us with the flexibility to create various user objects as needed.
+**Why does your team implement the patterns?**
+The Composite Pattern is utilized to maintain a consistent and hierarchical structure among our models. This pattern simplifies the process of managing and using various model instances by enabling us to treat them uniformly, whether they are individual objects or complex composites.
+We implement the Factory Pattern to abstract the creation logic of user objects. This is particularly important for our application as it allows us to encapsulate the instantiation logic and makes the user creation process adaptable to future changes, such as introducing new types of users. For example, a special user who manages only the stock database may be needed during the process of developing and servicing our app.
+**For what purpose (benefit) does your team implement the patterns?**
+The Composite Pattern
+1. Structured Code and Consistent Interface: By using the Composite Pattern to
+structure models, related objects can be treated uniformly. For instance, the Stock model inherits from the BaseModel and TimestampModel base classes, ensuring that all Stock-related objects share common attributes and behaviors.
+2. Code Reusability and Ease of Maintenance: Concentrating repeated functionalities and properties in the BaseModel simplifies the code and makes it easier to maintain. Defining functionalities common to all models in one place enables easier modifications or additions by only altering the BaseModel when needed.
+3. Enhanced Extensibility and Flexibility: Utilizing the Factory Pattern for user object creation encapsulates object creation logic, making it easier to modify or extend the creation process. If new types of user objects need to be added or modified, changes are confined within the factory, minimizing impacts on other parts of the codebase.
+4. Time and Cost Savings: Utilizing reusable code and structured design patterns reduces development time and lowers maintenance costs. Leveraging existing patterned structures allows for the incorporation of new features or system expansion while utilizing established patterns, thereby saving time and resources.
+By implementing these patterns, the advantages encompass structured code, consistency, improved reusability, easier maintenance, enhanced flexibility for future modifications, and significant time and cost savings in development and upkeep.
+
+The Factory Pattern offers the benefit of flexibility in object creation. By using this pattern, we can introduce new user types without changing the existing code. It is also in alignment with the Open/Closed Principle, one of the SOLID principles, which states that software entities should be open for extension but closed for modification.
+In summary, the implementation of these design patterns in the backend of our project aligns with our goals for a robust, maintainable, and scalable system that can gracefully evolve as the needs of our application grow and change.
+![Screenshot 2023-12-10 at 7 32 30 PM](https://github.com/snuhcs-course/swpp-2023-project-team-4/assets/76159480/1c6394b8-2b4c-4206-a3b5-7b1687fdc4e2)
 
 
 # _Testing Plan_
