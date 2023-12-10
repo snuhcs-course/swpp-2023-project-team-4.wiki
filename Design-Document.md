@@ -610,7 +610,7 @@ v1.6 2023.12.10 Update on
             }
             ```
 
-# _ML Deploy_
+# _ML_
 ## Step 1. Extracting Keywords
 The stock report texts are about the process of extracting essential data (labels) from an unlabeled summary. It involves extracting the top five keywords using keyword extraction algorithms for creating good summaries. Although extracting summaries on a sentence level was considered, keyword-level extractive summary is more suitable for this project since important content in an article is often scattered.
 
